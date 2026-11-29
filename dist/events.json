@@ -945,7 +945,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797033600000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/nocturnes-entre-plages-et-chemins-creux-2026/running-course-a-pied/1361506947442-20",
+    "eventLink": "https://www.klikego.com/inscription/nocturnes-entre-plages-et-chemins-creux-2026/course-a-pied-running/1361506947442-20",
     "name": "Nocturnes Entre Plages et Chemins Creux"
   },
   {
@@ -1166,7 +1166,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797120000000,
     "ending": 1797120000000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-de-noel-de-st-edern-2026/running-course-a-pied/1787682863879-1",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-de-noel-de-st-edern-2026/course-a-pied-running/1787682863879-1",
     "name": "Les Foulées de Noël de St Edern"
   },
   {
@@ -1231,7 +1231,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797120000000,
     "ending": 1797120000000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-lutins--cross-graulhet-athle--4-eme-edition-2026/running-course-a-pied/1724232492749-3",
+    "eventLink": "https://www.klikego.com/inscription/trail-des-lutins--cross-graulhet-athle--4-eme-edition-2026/course-a-pied-running/1724232492749-3",
     "name": "TRAIL DES LUTINS / CROSS GRAULHET ATHLE  4 ème édition"
   },
   {
@@ -2895,7 +2895,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803168000000,
     "ending": 1803168000000,
-    "eventLink": "https://www.klikego.com/inscription/foulees-castelnodaises-2027/running-course-a-pied/1440994663512-10",
+    "eventLink": "https://www.klikego.com/inscription/foulees-castelnodaises-2027/course-a-pied-running/1440994663512-10",
     "name": "Foulées Castelnodaises 2027"
   },
   {
@@ -3480,7 +3480,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805500800000,
     "ending": 1805500800000,
-    "eventLink": "https://www.klikego.com/inscription/course-nature-du-valais-4eme-edition-2027/running-course-a-pied/1687207399659-4",
+    "eventLink": "https://www.klikego.com/inscription/course-nature-du-valais-4eme-edition-2027/course-a-pied-running/1687207399659-4",
     "name": "Course Nature du Valais 4ème édition"
   },
   {
@@ -3610,7 +3610,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/running-course-a-pied/1699681901237-4",
+    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/course-a-pied-running/1699681901237-4",
     "name": "Ekiden de Touraine 2027"
   },
   {
@@ -3870,7 +3870,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806105600000,
     "ending": 1806105600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-entre-mer-et-terre-2027/running-course-a-pied/1729481588698-3",
+    "eventLink": "https://www.klikego.com/inscription/trail-entre-mer-et-terre-2027/course-a-pied-running/1729481588698-3",
     "name": "Trail entre Mer et Terre"
   },
   {
@@ -4676,7 +4676,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808438400000,
     "ending": 1808524800000,
-    "eventLink": "https://www.klikego.com/inscription/ultra-trail-des-monts-darree-utma-2027/running-course-a-pied/1748916984787-4",
+    "eventLink": "https://www.klikego.com/inscription/ultra-trail-des-monts-darree-utma-2027/course-a-pied-running/1748916984787-4",
     "name": "Ultra Trail des Monts d'Arrée (UTMA)"
   },
   {
@@ -5731,6 +5731,19 @@
     "ending": 1811635200000,
     "name": "2Eme Edition du « Trail de la vallée du Havre »",
     "eventLink": "https://www.timepulse.fr/evenements/voir/3473/2eme-edition-du-trail-de-la-vallee-du-havre-couffe"
+  },
+  {
+    "place": "unknown",
+    "city": "Chauvigne",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1811635200000,
+    "ending": 1811635200000,
+    "eventLink": "https://www.klikego.com/inscription/la-chauvigneenne-2027/course-a-pied-running/1792437518034-2",
+    "name": "LA CHAUVIGNÉENNE"
   },
   {
     "place": "unknown",
