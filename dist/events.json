@@ -100,7 +100,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796428800000,
     "ending": 1796428800000,
-    "eventLink": "https://www.klikego.com/inscription/course-des-poulets-de-janze-2026/course-a-pied-running/1702417514890-7",
+    "eventLink": "https://www.klikego.com/inscription/course-des-poulets-de-janze-2026/running-course-a-pied/1702417514890-7",
     "name": "Course des poulets de Janzé"
   },
   {
@@ -178,7 +178,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796428800000,
     "ending": 1796428800000,
-    "eventLink": "https://www.klikego.com/inscription/menestrail-2026/course-a-pied-running/1472150551876-14",
+    "eventLink": "https://www.klikego.com/inscription/menestrail-2026/running-course-a-pied/1472150551876-14",
     "name": "MENESTRAIL"
   },
   {
@@ -256,7 +256,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796428800000,
     "ending": 1796515200000,
-    "eventLink": "https://www.klikego.com/inscription/les-ribines-de-laber-ildut-edition-2026/running-course-a-pied/1531902866229-8",
+    "eventLink": "https://www.klikego.com/inscription/les-ribines-de-laber-ildut-edition-2026/course-a-pied-running/1531902866229-8",
     "name": "Les Ribines de l'Aber Ildut - édition 2026"
   },
   {
@@ -412,7 +412,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796515200000,
     "ending": 1796515200000,
-    "eventLink": "https://www.klikego.com/inscription/le-defi-de-kervallon-2026/running-course-a-pied/1687904431654-5",
+    "eventLink": "https://www.klikego.com/inscription/le-defi-de-kervallon-2026/course-a-pied-running/1687904431654-5",
     "name": "Le Défi de Kervallon"
   },
   {
@@ -464,7 +464,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796515200000,
     "ending": 1796515200000,
-    "eventLink": "https://www.klikego.com/inscription/rotte-des-gobions-verts-2026/running-course-a-pied/1409279910468-13",
+    "eventLink": "https://www.klikego.com/inscription/rotte-des-gobions-verts-2026/course-a-pied-running/1409279910468-13",
     "name": "ROTTE DES GOBIONS VERTS 2026"
   },
   {
@@ -477,7 +477,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796515200000,
     "ending": 1796515200000,
-    "eventLink": "https://www.klikego.com/inscription/saucony-10km-de-la-tour-eiffel-2026/running-course-a-pied/1687984162591-5",
+    "eventLink": "https://www.klikego.com/inscription/saucony-10km-de-la-tour-eiffel-2026/course-a-pied-running/1687984162591-5",
     "name": "Saucony 10km de la Tour Eiffel"
   },
   {
@@ -581,7 +581,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796947200000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/100km-du-pere-noel-2026/course-a-pied-running/1787878066543-5",
+    "eventLink": "https://www.klikego.com/inscription/100km-du-pere-noel-2026/running-course-a-pied/1787878066543-5",
     "name": "100km du Père Noël"
   },
   {
@@ -750,7 +750,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797033600000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/nocturnes-entre-plages-et-chemins-creux-2026/running-course-a-pied/1361506947442-20",
+    "eventLink": "https://www.klikego.com/inscription/nocturnes-entre-plages-et-chemins-creux-2026/course-a-pied-running/1361506947442-20",
     "name": "Nocturnes Entre Plages et Chemins Creux"
   },
   {
@@ -776,7 +776,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797033600000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/saint-mhervon-by-night-2026/course-a-pied-running/1713168971983-3",
+    "eventLink": "https://www.klikego.com/inscription/saint-mhervon-by-night-2026/running-course-a-pied/1713168971983-3",
     "name": "SAINT M'HERVON BY NIGHT"
   },
   {
@@ -906,8 +906,21 @@
     "registrationStatus": "open",
     "beginning": 1797120000000,
     "ending": 1797120000000,
-    "name": "CROSS DÉPARTEMENTAL DES SAPEURS-POMPIERS DU 44 - CLISSON",
+    "name": "CROSS DÉPARTEMENTAL DES SAPEURS-POMPIERS - CLISSON",
     "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3236"
+  },
+  {
+    "place": "unknown",
+    "city": "Quimper",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 7,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1797120000000,
+    "ending": 1797120000000,
+    "eventLink": "https://www.klikego.com/inscription/cross-du-corniguel-quimper-athle-2026/course-a-pied-running/jceb_1377094791298-16",
+    "name": "CROSS DU CORNIGUEL - QUIMPER ATHLE"
   },
   {
     "place": "unknown",
@@ -1322,7 +1335,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797724800000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pere-noel-2026/running-course-a-pied/1762380913706-2",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pere-noel-2026/course-a-pied-running/1762380913706-2",
     "name": "Les foulées du Père Noël 2026"
   },
   {
@@ -1348,7 +1361,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797724800000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/tlj5-trail-entre-landes-et-justice-2026/running-course-a-pied/1645087368296-7",
+    "eventLink": "https://www.klikego.com/inscription/tlj5-trail-entre-landes-et-justice-2026/course-a-pied-running/1645087368296-7",
     "name": "TLJ#5 - Trail Entre Landes et Justice"
   },
   {
@@ -1686,7 +1699,7 @@
     "registrationStatus": "unknown",
     "beginning": 1799539200000,
     "ending": 1799539200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-merdrignac--2027/course-a-pied-running/1794869128142-1",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-merdrignac--2027/running-course-a-pied/1794869128142-1",
     "name": "Trail de Merdrignac !"
   },
   {
@@ -1777,7 +1790,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800057600000,
     "ending": 1800144000000,
-    "eventLink": "https://www.klikego.com/inscription/inscription-bol-dair-2027/running-course-a-pied/1740975965646-5",
+    "eventLink": "https://www.klikego.com/inscription/inscription-bol-dair-2027/course-a-pied-running/1740975965646-5",
     "name": "Inscription bol d'air 2027"
   },
   {
@@ -2323,7 +2336,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801958400000,
     "ending": 1801958400000,
-    "eventLink": "https://www.klikego.com/inscription/10km-des-champs-elysees-fulfil-2027/running-course-a-pied/1665608501151-7",
+    "eventLink": "https://www.klikego.com/inscription/10km-des-champs-elysees-fulfil-2027/course-a-pied-running/1665608501151-7",
     "name": "10km des Champs-Elysées Fulfil"
   },
   {
@@ -2349,7 +2362,7 @@
     "registrationStatus": "open",
     "beginning": 1801958400000,
     "ending": 1801958400000,
-    "name": "CROSS DÉPARTEMENTAL DES SAPEURS-POMPIERS DU 44 - MONTOIR-DE-BRETAGNE",
+    "name": "CROSS DÉPARTEMENTAL DES SAPEURS-POMPIERS - MONTOIR-DE-BRETAGNE",
     "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3237"
   },
   {
@@ -2505,7 +2518,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801958400000,
     "ending": 1801958400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-les-nathurialaises-2027/course-a-pied-running/1478020464777-22",
+    "eventLink": "https://www.klikego.com/inscription/trail-les-nathurialaises-2027/running-course-a-pied/1478020464777-22",
     "name": "Trail Les Nathurialaises"
   },
   {
@@ -2570,7 +2583,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802476800000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/18eme-trail-de-lavault-ste-anne-et-de-montlucon-communaute-03-2027/course-a-pied-running/1362022700551-13",
+    "eventLink": "https://www.klikego.com/inscription/18eme-trail-de-lavault-ste-anne-et-de-montlucon-communaute-03-2027/running-course-a-pied/1362022700551-13",
     "name": "18ème TRAIL de Lavault-Ste-Anne et de Montluçon Communauté (03)"
   },
   {
@@ -2622,7 +2635,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802563200000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/course-nature-de-la-choinette-2027/running-course-a-pied/1357856887792-14",
+    "eventLink": "https://www.klikego.com/inscription/course-nature-de-la-choinette-2027/course-a-pied-running/1357856887792-14",
     "name": "Course NATURE de la choinette"
   },
   {
@@ -2661,7 +2674,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802563200000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/mtrail-3-2027/course-a-pied-running/1727916906762-3",
+    "eventLink": "https://www.klikego.com/inscription/mtrail-3-2027/running-course-a-pied/1727916906762-3",
     "name": "M'TRAIL 3"
   },
   {
@@ -2718,6 +2731,19 @@
   },
   {
     "place": "unknown",
+    "city": "BLOU",
+    "departementNumber": 49,
+    "eventType": "running",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "https://www.espace-competition.com/Facebook%20Longue%20Run%20&%20Trail",
+    "registrationStatus": "open",
+    "beginning": 1803081600000,
+    "ending": 1803081600000,
+    "name": "COURSE SEMI-NOCTURNE DE LA BUTTE XXS 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3270"
+  },
+  {
+    "place": "unknown",
     "city": "Lanfains",
     "departementNumber": 22,
     "eventType": "unknown",
@@ -2739,7 +2765,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803081600000,
     "ending": 1803168000000,
-    "eventLink": "https://www.klikego.com/inscription/17eme-authentic-barjots-trail-2027/running-course-a-pied/1695948070100-5",
+    "eventLink": "https://www.klikego.com/inscription/17eme-authentic-barjots-trail-2027/course-a-pied-running/1695948070100-5",
     "name": "17eme Authentic Barjots Trail"
   },
   {
@@ -2791,7 +2817,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803168000000,
     "ending": 1803168000000,
-    "eventLink": "https://www.klikego.com/inscription/la-guengataise-2027/course-a-pied-running/1482479888423-11",
+    "eventLink": "https://www.klikego.com/inscription/la-guengataise-2027/running-course-a-pied/1482479888423-11",
     "name": "La Guengataise"
   },
   {
@@ -2973,8 +2999,21 @@
     "registrationStatus": "unknown",
     "beginning": 1804291200000,
     "ending": 1804291200000,
-    "eventLink": "https://www.klikego.com/inscription/montertrun-2027/course-a-pied-running/1794970115959-1",
+    "eventLink": "https://www.klikego.com/inscription/montertrun-2027/running-course-a-pied/1794970115959-1",
     "name": "Montert'run"
+  },
+  {
+    "place": "unknown",
+    "city": "SULLY SUR LOIRE",
+    "departementNumber": 45,
+    "eventType": "poursuite_sur_terre",
+    "numberOfRaceVariants": 15,
+    "registrationLink": "https://sites.google.com/view/autopoursuitecentre/accueil",
+    "registrationStatus": "not_open_yet",
+    "beginning": 1804291200000,
+    "ending": 1804291200000,
+    "name": "PRE-CONTROLE SULLY SUR LOIRE 6 MARS SAMEDI= 9H À12H ET 14H À 17H",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3269"
   },
   {
     "place": "unknown",
@@ -2986,7 +3025,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804291200000,
     "ending": 1804291200000,
-    "eventLink": "https://www.klikego.com/inscription/relais-de-nuit-de-melesse-2027/course-a-pied-running/1479969728008-13",
+    "eventLink": "https://www.klikego.com/inscription/relais-de-nuit-de-melesse-2027/running-course-a-pied/1479969728008-13",
     "name": "Relais de Nuit de Melesse"
   },
   {
@@ -3001,6 +3040,19 @@
     "ending": 1804291200000,
     "eventLink": "https://www.klikego.com/inscription/trail-du-bro-reoz-56-rieux-2027/running-course-a-pied/1478424292546-10",
     "name": "TRAIL DU BRO REOZ (56 RIEUX)"
+  },
+  {
+    "place": "unknown",
+    "city": "SAINT MARTIN DES NOYERS",
+    "departementNumber": 85,
+    "eventType": "trail",
+    "numberOfRaceVariants": 19,
+    "registrationLink": "https://stmartincourse.wixsite.com/smca",
+    "registrationStatus": "not_open_yet",
+    "beginning": 1804291200000,
+    "ending": 1804377600000,
+    "name": "LA MARTINOYENNE",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3265"
   },
   {
     "place": "unknown",
@@ -3077,7 +3129,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804377600000,
     "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/la-ronde-des-ruelles-2027/course-a-pied-running/1700617924341-4",
+    "eventLink": "https://www.klikego.com/inscription/la-ronde-des-ruelles-2027/running-course-a-pied/1700617924341-4",
     "name": "La Ronde des Ruelles 2027"
   },
   {
@@ -3090,7 +3142,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804377600000,
     "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/la-run-elles-2027/course-a-pied-running/1794563308291-1",
+    "eventLink": "https://www.klikego.com/inscription/la-run-elles-2027/running-course-a-pied/1794563308291-1",
     "name": "LA RUN ELLES"
   },
   {
@@ -3160,6 +3212,19 @@
   },
   {
     "place": "unknown",
+    "city": "SAINT SYLVAIN D'ANJOU",
+    "departementNumber": 49,
+    "eventType": "running",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "https://www.athletisme-asssa.com/en-savoir-plus/le-semi-sylvanais-126788",
+    "registrationStatus": "open",
+    "beginning": 1804377600000,
+    "ending": 1804377600000,
+    "name": "SEMI-MARATHON ET LE DIX SYLVANAIS",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3243"
+  },
+  {
+    "place": "unknown",
     "city": "Beynat",
     "departementNumber": 19,
     "eventType": "unknown",
@@ -3170,19 +3235,6 @@
     "ending": 1804377600000,
     "eventLink": "https://www.klikego.com/inscription/trail-des-chataigniers-2027/running-course-a-pied/1638911564531-6",
     "name": "Trail des Châtaigniers 2027"
-  },
-  {
-    "place": "unknown",
-    "city": "St mesmin",
-    "departementNumber": 24,
-    "eventType": "unknown",
-    "numberOfRaceVariants": 6,
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1804377600000,
-    "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-gorges-de-lauvezere-2027/course-a-pied-running/1735009639165-3",
-    "name": "Trail des Gorges de l'Auvezere 2027"
   },
   {
     "place": "unknown",
@@ -3212,6 +3264,19 @@
   },
   {
     "place": "unknown",
+    "city": "GENNES SUR GLAIZE",
+    "departementNumber": 53,
+    "eventType": "trail",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3268",
+    "registrationStatus": "open",
+    "beginning": 1804377600000,
+    "ending": 1804377600000,
+    "name": "TRAIL LES PETITS PAS",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3268"
+  },
+  {
+    "place": "unknown",
     "city": "Bohal",
     "departementNumber": 56,
     "eventType": "unknown",
@@ -3222,6 +3287,19 @@
     "ending": 1804896000000,
     "eventLink": "https://www.klikego.com/inscription/apollo-trail-2027/running-course-a-pied/1588202295637-6",
     "name": "Apollo Trail"
+  },
+  {
+    "place": "unknown",
+    "city": "SAINTE-GEMMES-SUR-LOIRE",
+    "departementNumber": 49,
+    "eventType": "trail",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "https://www.instagram.com/les_foulees_nocturnes49?mdxt=andyYXc4N3hkNHBt&utm_source=qr",
+    "registrationStatus": "open",
+    "beginning": 1804896000000,
+    "ending": 1804896000000,
+    "name": "BOURSE AUX DOSSARDS - LES FOULÉES NOCTURNES 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3273"
   },
   {
     "place": "unknown",
@@ -3248,6 +3326,19 @@
     "ending": 1804896000000,
     "eventLink": "https://www.klikego.com/inscription/la-foulee-des-peres-2027/running-course-a-pied/1702417514890-8",
     "name": "La Foulée des Pères"
+  },
+  {
+    "place": "unknown",
+    "city": "SAINTE-GEMMES-SUR-LOIRE",
+    "departementNumber": 49,
+    "eventType": "trail",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "https://www.instagram.com/les_foulees_nocturnes49?mdxt=andyYXc4N3hkNHBt&utm_source=qr",
+    "registrationStatus": "open",
+    "beginning": 1804896000000,
+    "ending": 1804896000000,
+    "name": "LES FOULÉES NOCTURNES 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3259"
   },
   {
     "place": "unknown",
@@ -3389,7 +3480,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/les-10h-naon-backyard-2027/course-a-pied-running/1793414905300-1",
+    "eventLink": "https://www.klikego.com/inscription/les-10h-naon-backyard-2027/running-course-a-pied/1793414905300-1",
     "name": "Les 10H NAON #Backyard"
   },
   {
@@ -3402,7 +3493,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/course-a-pied-running/1746901406112-2",
+    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/running-course-a-pied/1746901406112-2",
     "name": "roc'han tour"
   },
   {
@@ -3417,6 +3508,19 @@
     "ending": 1804982400000,
     "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-la-rochelle-2027/running-course-a-pied/1419371741424-32",
     "name": "Semi-marathon de La Rochelle"
+  },
+  {
+    "place": "unknown",
+    "city": "ORVAULT",
+    "departementNumber": 44,
+    "eventType": "running",
+    "numberOfRaceVariants": 8,
+    "registrationLink": "https://www.espace-competition.com/www.semi-marathonorvault.fr",
+    "registrationStatus": "open",
+    "beginning": 1804982400000,
+    "ending": 1804982400000,
+    "name": "SEMI-MARATHON ORVAULT 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3247"
   },
   {
     "place": "unknown",
@@ -3628,6 +3732,19 @@
   },
   {
     "place": "unknown",
+    "city": "EN SOUTIEN A GABRIELLE",
+    "departementNumber": 85,
+    "eventType": "running",
+    "numberOfRaceVariants": 8,
+    "registrationLink": "https://www.lavenansaltaise.fr/",
+    "registrationStatus": "open",
+    "beginning": 1805587200000,
+    "ending": 1805587200000,
+    "name": "LA VENANSALTAISE 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3223"
+  },
+  {
+    "place": "unknown",
     "city": "Payzac",
     "departementNumber": 24,
     "eventType": "unknown",
@@ -3636,7 +3753,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/le-trail-du-printemps-de-payzac-2027/running-course-a-pied/1792722228204-1",
+    "eventLink": "https://www.klikego.com/inscription/le-trail-du-printemps-de-payzac-2027/course-a-pied-running/1792722228204-1",
     "name": "Le Trail du printemps de Payzac"
   },
   {
@@ -3675,7 +3792,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-de-lespace-2027/running-course-a-pied/1787878066543-2",
+    "eventLink": "https://www.klikego.com/inscription/marathon-de-lespace-2027/course-a-pied-running/1787878066543-2",
     "name": "Marathon de l'Espace 2027"
   },
   {
@@ -3909,7 +4026,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806105600000,
     "ending": 1806192000000,
-    "eventLink": "https://www.klikego.com/inscription/les-galopades-tranchaises-2027/course-a-pied-running/1289363737972-24",
+    "eventLink": "https://www.klikego.com/inscription/les-galopades-tranchaises-2027/running-course-a-pied/1289363737972-24",
     "name": "Les galopades tranchaises"
   },
   {
@@ -3948,7 +4065,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806192000000,
     "ending": 1806192000000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-de-paques-2027/running-course-a-pied/1775768534041-2",
+    "eventLink": "https://www.klikego.com/inscription/corrida-de-paques-2027/course-a-pied-running/1775768534041-2",
     "name": "Corrida de Pâques"
   },
   {
@@ -3961,8 +4078,34 @@
     "registrationStatus": "unknown",
     "beginning": 1806192000000,
     "ending": 1806192000000,
-    "eventLink": "https://www.klikego.com/inscription/course-du-pont-du-diable-2027/running-course-a-pied/1645499121688-7",
+    "eventLink": "https://www.klikego.com/inscription/course-du-pont-du-diable-2027/course-a-pied-running/1645499121688-7",
     "name": "Course du Pont du Diable 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Caen",
+    "departementNumber": 14,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1806192000000,
+    "ending": 1806192000000,
+    "eventLink": "https://www.klikego.com/inscription/duathlon-de-caen-2027/triathlon/1513897436512-22",
+    "name": "Duathlon de Caen 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "SEGRÉ",
+    "departementNumber": 49,
+    "eventType": "running",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "https://www.espace-competition.com/www.athletisme-esshautanjou.fr",
+    "registrationStatus": "open",
+    "beginning": 1806192000000,
+    "ending": 1806192000000,
+    "name": "L'EXPRESS SEGRÉENNE",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3264"
   },
   {
     "place": "unknown",
@@ -3992,16 +4135,16 @@
   },
   {
     "place": "unknown",
-    "city": "St astier",
-    "departementNumber": 24,
+    "city": "St herblain",
+    "departementNumber": 44,
     "eventType": "unknown",
-    "numberOfRaceVariants": 1,
+    "numberOfRaceVariants": 5,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1806192000000,
     "ending": 1806192000000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-trail-perigord-blanc-2027/course-a-pied-running/1725587953930-8",
-    "name": "Marathon Trail Périgord Blanc 2027"
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-atlantisport-trails-2027/course-a-pied-running/1441921694517-22",
+    "name": "LES FOULEES ATLANTISPORT, TRAILS"
   },
   {
     "place": "Allée des sport",
@@ -4161,6 +4304,19 @@
   },
   {
     "place": "unknown",
+    "city": "SAINT FIACRE SUR MAINE",
+    "departementNumber": 44,
+    "eventType": "trail",
+    "numberOfRaceVariants": 5,
+    "registrationLink": "https://www.facebook.com/fiacraise",
+    "registrationStatus": "open",
+    "beginning": 1806710400000,
+    "ending": 1806796800000,
+    "name": "LA FIACRAISE 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3220"
+  },
+  {
+    "place": "unknown",
     "city": "Les sables d olonne",
     "departementNumber": 85,
     "eventType": "unknown",
@@ -4223,6 +4379,19 @@
     "ending": 1806796800000,
     "eventLink": "https://www.klikego.com/inscription/concarncur-2027/running-course-a-pied/1766526641993-2",
     "name": "Concarn'Cœur 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "MONTREVERD",
+    "departementNumber": 85,
+    "eventType": "trail",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3271",
+    "registrationStatus": "open",
+    "beginning": 1806796800000,
+    "ending": 1806796800000,
+    "name": "COURSE NATURE DES BATTAGES",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3271"
   },
   {
     "place": "unknown",
@@ -4390,7 +4559,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-la-vezere-2027/running-course-a-pied/1701808925456-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-la-vezere-2027/course-a-pied-running/1701808925456-4",
     "name": "Trail de la Vézère 2027"
   },
   {
@@ -4455,7 +4624,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807315200000,
     "ending": 1807315200000,
-    "eventLink": "https://www.klikego.com/inscription/report-marathon-vert-rennes-groupe-interaction-2026-2027/running-course-a-pied/1284761384288-44",
+    "eventLink": "https://www.klikego.com/inscription/report-marathon-vert-rennes-groupe-interaction-2026-2027/course-a-pied-running/1284761384288-44",
     "name": "REPORT - Marathon Vert Rennes Groupe Interaction 2026"
   },
   {
@@ -4676,7 +4845,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807920000000,
     "ending": 1807920000000,
-    "eventLink": "https://www.klikego.com/inscription/tiken-trail-2027/running-course-a-pied/1717731190286-5",
+    "eventLink": "https://www.klikego.com/inscription/tiken-trail-2027/course-a-pied-running/1717731190286-5",
     "name": "Tiken Trail"
   },
   {
@@ -4715,7 +4884,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807920000000,
     "ending": 1807920000000,
-    "eventLink": "https://www.klikego.com/inscription/tro-park-tour-2027/running-course-a-pied/1703796032765-4",
+    "eventLink": "https://www.klikego.com/inscription/tro-park-tour-2027/course-a-pied-running/1703796032765-4",
     "name": "TRO PARK TOUR"
   },
   {
@@ -4743,6 +4912,19 @@
     "ending": 1808006400000,
     "eventLink": "https://www.klikego.com/inscription/trail-by-apiruntour-2027/running-course-a-pied/1624160890633-8",
     "name": "TRAIL by Apiruntour"
+  },
+  {
+    "place": "unknown",
+    "city": "Beaumont",
+    "departementNumber": 24,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808006400000,
+    "ending": 1808006400000,
+    "eventLink": "https://www.klikego.com/inscription/marathon-trail-perigord--pourpre-2027/running-course-a-pied/1725587953930-8",
+    "name": "Marathon Trail Périgord  Pourpre 2027"
   },
   {
     "place": "unknown",
@@ -4897,7 +5079,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808611200000,
     "ending": 1808611200000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-lions-2027/course-a-pied-running/1768944136640-2",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-lions-2027/running-course-a-pied/1768944136640-2",
     "name": "LES FOULEES DU LIONS"
   },
   {
@@ -5027,8 +5209,21 @@
     "registrationStatus": "unknown",
     "beginning": 1809043200000,
     "ending": 1809043200000,
-    "eventLink": "https://www.klikego.com/inscription/urban-trail-de-villedieu-les-poeles-2027/running-course-a-pied/1729370475941-3",
+    "eventLink": "https://www.klikego.com/inscription/urban-trail-de-villedieu-les-poeles-2027/course-a-pied-running/1729370475941-3",
     "name": "URBAN TRAIL de Villedieu les poêles 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Blaye les mines",
+    "departementNumber": 81,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1809129600000,
+    "ending": 1809129600000,
+    "eventLink": "https://www.klikego.com/inscription/blue-race-2027/course-a-pied-running/1795124645027-1",
+    "name": "Blue Race"
   },
   {
     "place": "unknown",
@@ -5123,6 +5318,19 @@
   },
   {
     "place": "unknown",
+    "city": "Plechatel",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1809129600000,
+    "ending": 1809216000000,
+    "eventLink": "https://www.klikego.com/inscription/trail-de-plechatel-2027/course-a-pied-running/1766908410967-2",
+    "name": "TRAIL DE PLECHATEL"
+  },
+  {
+    "place": "unknown",
     "city": "St martin de sanzay",
     "departementNumber": 79,
     "eventType": "unknown",
@@ -5144,8 +5352,47 @@
     "registrationStatus": "unknown",
     "beginning": 1809216000000,
     "ending": 1809216000000,
-    "eventLink": "https://www.klikego.com/inscription/38eme-boucles-daureil-2027/running-course-a-pied/1671070927730-5",
+    "eventLink": "https://www.klikego.com/inscription/38eme-boucles-daureil-2027/course-a-pied-running/1671070927730-5",
     "name": "38eme Boucles d'Aureil 2027"
+  },
+  {
+    "place": "Planete Racing 306, Route d'Apremont",
+    "city": "Challans",
+    "departementNumber": 85,
+    "eventType": "triathlon",
+    "numberOfRaceVariants": "unknown",
+    "registrationLink": "",
+    "registrationStatus": "open",
+    "beginning": 1809216000000,
+    "ending": 1809216000000,
+    "name": "PLANETE RACING AQUARUN",
+    "eventLink": "https://www.timepulse.fr/evenements/voir/3661/planete-racing-aquarun-challans"
+  },
+  {
+    "place": "unknown",
+    "city": "POMMERIEUX",
+    "departementNumber": 53,
+    "eventType": "running",
+    "numberOfRaceVariants": 8,
+    "registrationLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3263",
+    "registrationStatus": "open",
+    "beginning": 1809216000000,
+    "ending": 1809216000000,
+    "name": "TRAIL DES MOUILLOTINS 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3263"
+  },
+  {
+    "place": "unknown",
+    "city": "Begles",
+    "departementNumber": 33,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1809216000000,
+    "ending": 1809216000000,
+    "eventLink": "https://www.klikego.com/inscription/triathlon-du-ca-beglais-et-de-la-ville-de-begles-2027/triathlon/1761863174941-3",
+    "name": "Triathlon du CA Béglais et de la ville de Bègles 2027"
   },
   {
     "place": "unknown",
@@ -5209,7 +5456,7 @@
     "registrationStatus": "unknown",
     "beginning": 1809648000000,
     "ending": 1809648000000,
-    "eventLink": "https://www.klikego.com/inscription/championnat-du-monde-de-joelette-2027/running-course-a-pied/1673383413306-5",
+    "eventLink": "https://www.klikego.com/inscription/championnat-du-monde-de-joelette-2027/course-a-pied-running/1673383413306-5",
     "name": "Championnat du Monde de Joëlette 2027"
   },
   {
@@ -5638,8 +5885,21 @@
     "registrationStatus": "unknown",
     "beginning": 1811030400000,
     "ending": 1811030400000,
-    "eventLink": "https://www.klikego.com/inscription/la-govenaise-nature-2027/running-course-a-pied/1790280776134-1",
+    "eventLink": "https://www.klikego.com/inscription/la-govenaise-nature-2027/course-a-pied-running/1790280776134-1",
     "name": "La Govenaise Nature"
+  },
+  {
+    "place": "unknown",
+    "city": "SAINT-GERMAIN-DE-LA-GRANGE",
+    "departementNumber": 78,
+    "eventType": "running",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "https://lagrangeanimee.fr/evenements/grange-boucle?from=evenements",
+    "registrationStatus": "not_open_yet",
+    "beginning": 1811030400000,
+    "ending": 1811030400000,
+    "name": "LA GRANGE BOUCLE - 23 MAI 2027",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3249"
   },
   {
     "place": "unknown",
@@ -5890,6 +6150,19 @@
   },
   {
     "place": "unknown",
+    "city": "THOUARCE",
+    "departementNumber": 49,
+    "eventType": "trail",
+    "numberOfRaceVariants": 8,
+    "registrationLink": "http://www.crapahutedebellevigne.com/",
+    "registrationStatus": "closed",
+    "beginning": 1811635200000,
+    "ending": 1811635200000,
+    "name": "CRAPAHUTE DE BELLEVIGNE - 8EME EDITION",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3251"
+  },
+  {
+    "place": "unknown",
     "city": "Chauvigne",
     "departementNumber": 35,
     "eventType": "unknown",
@@ -5929,6 +6202,19 @@
   },
   {
     "place": "unknown",
+    "city": "LE LION D'ANGERS",
+    "departementNumber": 49,
+    "eventType": "trail",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "https://www.athletisme-esshautanjou.fr/",
+    "registrationStatus": "closed",
+    "beginning": 1811635200000,
+    "ending": 1811635200000,
+    "name": "SUR LA TRACE DU LION",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3255"
+  },
+  {
+    "place": "unknown",
     "city": "Perros guirec",
     "departementNumber": 22,
     "eventType": "unknown",
@@ -5937,7 +6223,7 @@
     "registrationStatus": "unknown",
     "beginning": 1811635200000,
     "ending": 1811635200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-en-guirec-2027/running-course-a-pied/1696301742328-6",
+    "eventLink": "https://www.klikego.com/inscription/trail-en-guirec-2027/course-a-pied-running/1696301742328-6",
     "name": "TRAIL EN GUIREC"
   },
   {
@@ -5952,6 +6238,19 @@
     "ending": 1811635200000,
     "eventLink": "https://www.klikego.com/inscription/triathlon-de-chateauneuf-la-foret-2027/triathlon/1681938671235-2",
     "name": "Triathlon de Châteauneuf-La-Forêt 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Puteaux",
+    "departementNumber": 92,
+    "eventType": "unknown",
+    "numberOfRaceVariants": "unknown",
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1811980800000,
+    "ending": 1811980800000,
+    "eventLink": "https://www.klikego.com/inscription/enfants-sans-cancer-city-2027/course-a-pied-running/1793913818103-1",
+    "name": "Enfants sans Cancer City 2027"
   },
   {
     "place": "Parvis de la Défense",
@@ -6004,6 +6303,19 @@
     "ending": 1812153600000,
     "eventLink": "https://www.klikego.com/inscription/la-course-de-st-martin-le-chatel-2027/running-course-a-pied/1700718644109-4",
     "name": "La Course de St Martin le Chatel"
+  },
+  {
+    "place": "unknown",
+    "city": "St mars la reorthe",
+    "departementNumber": 85,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812153600000,
+    "ending": 1812153600000,
+    "eventLink": "https://www.klikego.com/inscription/le-marsitrail-2027/course-a-pied-running/1764187860820-2",
+    "name": "Le MarsiTrail 2027"
   },
   {
     "place": "unknown",
@@ -6124,6 +6436,19 @@
   },
   {
     "place": "unknown",
+    "city": "Crouy sur ourcq",
+    "departementNumber": 77,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 5,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812240000000,
+    "ending": 1812240000000,
+    "eventLink": "https://www.klikego.com/inscription/trail-du-pays-de-lourcq-2027/course-a-pied-running/1543978729360-8",
+    "name": "Trail du Pays de l'Ourcq"
+  },
+  {
+    "place": "unknown",
     "city": "Argeles sur mer",
     "departementNumber": 66,
     "eventType": "unknown",
@@ -6150,6 +6475,19 @@
   },
   {
     "place": "unknown",
+    "city": "Guern",
+    "departementNumber": 56,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812758400000,
+    "ending": 1812844800000,
+    "eventLink": "https://www.klikego.com/inscription/la-trace-sans-fin-de-la-sarre-56-2027/course-a-pied-running/1485062856121-13",
+    "name": "La Trace Sans Fin de la Sarre (56)"
+  },
+  {
+    "place": "unknown",
     "city": "Les portes en re",
     "departementNumber": 17,
     "eventType": "unknown",
@@ -6160,6 +6498,32 @@
     "ending": 1812844800000,
     "eventLink": "https://www.klikego.com/inscription/t24-ile-de-re-2027/triathlon/1603485341795-21",
     "name": "T24 ILE DE RÉ 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Combleux",
+    "departementNumber": 45,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812758400000,
+    "ending": 1812844800000,
+    "eventLink": "https://www.klikego.com/inscription/triathlon-du-brin-damour-2027/triathlon/1795059802127-1",
+    "name": "Triathlon du Brin d'Amour"
+  },
+  {
+    "place": "unknown",
+    "city": "Plougonvelin",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 11,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812844800000,
+    "ending": 1812844800000,
+    "eventLink": "https://www.klikego.com/inscription/ltb-la-ty-bonheur-2027/course-a-pied-running/1795146662202-1",
+    "name": "LTB - La Ty Bonheur"
   },
   {
     "place": "unknown",
@@ -6628,6 +6992,19 @@
     "ending": 1821916800000,
     "eventLink": "https://www.klikego.com/inscription/duathlon-de-haute-auvergne-2027/triathlon/1770768833735-2",
     "name": "Duathlon de Haute Auvergne"
+  },
+  {
+    "place": "unknown",
+    "city": "St cloud",
+    "departementNumber": 92,
+    "eventType": "unknown",
+    "numberOfRaceVariants": "unknown",
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1821916800000,
+    "ending": 1821916800000,
+    "eventLink": "https://www.klikego.com/inscription/enfants-sans-cancer-2027/running-course-a-pied/1793913818103-2",
+    "name": "Enfants sans Cancer 2027"
   },
   {
     "place": "Domaine National de Saint Cloud",
