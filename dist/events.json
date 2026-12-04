@@ -529,7 +529,7 @@
     "registrationStatus": "unknown",
     "beginning": 1796515200000,
     "ending": 1796515200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-porteur-deau-2026/running-course-a-pied/1380671358520-19",
+    "eventLink": "https://www.klikego.com/inscription/trail-du-porteur-deau-2026/course-a-pied-running/1380671358520-19",
     "name": "Trail du Porteur d'Eau"
   },
   {
@@ -1322,7 +1322,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797724800000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pere-noel-2026/running-course-a-pied/jceb_1353799518037-29",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pere-noel-2026/course-a-pied-running/jceb_1353799518037-29",
     "name": "LES FOULEES DU PERE NOEL 2026"
   },
   {
@@ -1829,7 +1829,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800057600000,
     "ending": 1800144000000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-pecharmant-2027/running-course-a-pied/1726102705683-3",
+    "eventLink": "https://www.klikego.com/inscription/trail-du-pecharmant-2027/course-a-pied-running/1726102705683-3",
     "name": "Trail du Pécharmant 2027"
   },
   {
@@ -1842,7 +1842,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800144000000,
     "ending": 1800144000000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-chaleonnaises-2027/running-course-a-pied/1790105730298-1",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-chaleonnaises-2027/course-a-pied-running/1790105730298-1",
     "name": "Les foulées Chaléonnaises"
   },
   {
@@ -1985,7 +1985,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800662400000,
     "ending": 1800662400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-habitations-2027/running-course-a-pied/1479886996157-44",
+    "eventLink": "https://www.klikego.com/inscription/trail-habitations-2027/course-a-pied-running/1479886996157-44",
     "name": "TRAIL HABITATIONS"
   },
   {
@@ -2947,7 +2947,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803772800000,
     "ending": 1803772800000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-anglais-2027/running-course-a-pied/1699481084702-18",
+    "eventLink": "https://www.klikego.com/inscription/trail-des-anglais-2027/course-a-pied-running/1699481084702-18",
     "name": "TRAIL DES ANGLAIS"
   },
   {
@@ -3066,6 +3066,19 @@
     "ending": 1804377600000,
     "eventLink": "https://www.klikego.com/inscription/trail-des-grands-couteliers-2027/running-course-a-pied/1678762333619-7",
     "name": "TRAIL DES GRANDS COUTELIERS 2027"
+  },
+  {
+    "place": "Stade du Moulin Boisseau",
+    "city": "Carquefou",
+    "departementNumber": 44,
+    "eventType": "course_a_pied",
+    "numberOfRaceVariants": "unknown",
+    "registrationLink": "",
+    "registrationStatus": "open",
+    "beginning": 1804377600000,
+    "ending": 1804377600000,
+    "name": "10km Carquefou",
+    "eventLink": "https://www.timepulse.fr/evenements/voir/3662/10km-carquefou-carquefou"
   },
   {
     "place": "unknown",
@@ -3261,6 +3274,19 @@
     "ending": 1804377600000,
     "name": "Trail du ruisseau",
     "eventLink": "https://www.timepulse.fr/evenements/voir/3635/trail-du-ruisseau-arthon-en-retz"
+  },
+  {
+    "place": "unknown",
+    "city": "La chapelle st laurent",
+    "departementNumber": 79,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1804377600000,
+    "ending": 1804377600000,
+    "eventLink": "https://www.klikego.com/inscription/trail-les-foulees-chapelaises-2027/course-a-pied-running/1677015040086-4",
+    "name": "Trail les Foulées Chapelaises 2027"
   },
   {
     "place": "unknown",
@@ -3493,7 +3519,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/running-course-a-pied/1746901406112-2",
+    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/course-a-pied-running/1746901406112-2",
     "name": "roc'han tour"
   },
   {
@@ -3727,7 +3753,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/la-riberacoise-2027/running-course-a-pied/1790934307526-1",
+    "eventLink": "https://www.klikego.com/inscription/la-riberacoise-2027/course-a-pied-running/1790934307526-1",
     "name": "La Ribéracoise"
   },
   {
@@ -3937,6 +3963,19 @@
     "ending": 1805587200000,
     "eventLink": "https://www.klikego.com/inscription/trail-de-lorette-2027/running-course-a-pied/1670899933015-5",
     "name": "Trail de Lorette"
+  },
+  {
+    "place": "unknown",
+    "city": "Plouegat guerand",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1805587200000,
+    "ending": 1805587200000,
+    "eventLink": "https://www.klikego.com/inscription/trail-des-cerises-2027/course-a-pied-running/1478005046276-11",
+    "name": "Trail des Cerises"
   },
   {
     "place": "unknown",
@@ -4392,6 +4431,19 @@
     "ending": 1806796800000,
     "name": "COURSE NATURE DES BATTAGES",
     "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3271"
+  },
+  {
+    "place": "unknown",
+    "city": "Sainteny",
+    "departementNumber": 50,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1806796800000,
+    "ending": 1806796800000,
+    "eventLink": "https://www.klikego.com/inscription/de-la-terre-au-marais-2027/course-a-pied-running/1704262624654-4",
+    "name": "De la Terre au marais"
   },
   {
     "place": "unknown",
@@ -5172,6 +5224,19 @@
     "ending": 1808611200000,
     "eventLink": "https://www.klikego.com/inscription/trail-de-plouguin-8eme-edition-2027/running-course-a-pied/1481329263531-10",
     "name": "Trail de Plouguin - 8ème édition"
+  },
+  {
+    "place": "unknown",
+    "city": "Port brillet",
+    "departementNumber": 53,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 7,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808611200000,
+    "ending": 1808611200000,
+    "eventLink": "https://www.klikego.com/inscription/trail-des-fondeurs-2027/course-a-pied-running/1766013258073-2",
+    "name": "Trail des Fondeurs"
   },
   {
     "place": "unknown",
