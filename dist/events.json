@@ -659,7 +659,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797033600000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-de-perros-guirec-2026/running-course-a-pied/1779142645617-1",
+    "eventLink": "https://www.klikego.com/inscription/corrida-de-perros-guirec-2026/course-a-pied-running/1779142645617-1",
     "name": "Corrida de Perros Guirec"
   },
   {
@@ -1829,7 +1829,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800057600000,
     "ending": 1800144000000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-pecharmant-2027/running-course-a-pied/1726102705683-3",
+    "eventLink": "https://www.klikego.com/inscription/trail-du-pecharmant-2027/course-a-pied-running/1726102705683-3",
     "name": "Trail du Pécharmant 2027"
   },
   {
@@ -2375,7 +2375,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801958400000,
     "ending": 1801958400000,
-    "eventLink": "https://www.klikego.com/inscription/foulees-landerneennes-challenge-de-lelorn-2027/running-course-a-pied/1577693427059-8",
+    "eventLink": "https://www.klikego.com/inscription/foulees-landerneennes-challenge-de-lelorn-2027/course-a-pied-running/1577693427059-8",
     "name": "Foulées Landernéennes - Challenge de l'Elorn"
   },
   {
@@ -2692,6 +2692,19 @@
   },
   {
     "place": "unknown",
+    "city": "Aubusson",
+    "departementNumber": 23,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1802563200000,
+    "ending": 1802563200000,
+    "eventLink": "https://www.klikego.com/inscription/trail-de-la-saint-valentin-2027/course-a-pied-running/1700012433865-4",
+    "name": "Trail de la Saint-Valentin"
+  },
+  {
+    "place": "unknown",
     "city": "Trebry",
     "departementNumber": 22,
     "eventType": "unknown",
@@ -2869,7 +2882,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803686400000,
     "ending": 1803686400000,
-    "eventLink": "https://www.klikego.com/inscription/foulees-saint-gilloises-2027--20eme-edition/running-course-a-pied/1260829885238-17",
+    "eventLink": "https://www.klikego.com/inscription/foulees-saint-gilloises-2027--20eme-edition/course-a-pied-running/1260829885238-17",
     "name": "Foulées Saint-Gilloises 2027 : 20ème édition"
   },
   {
@@ -3909,7 +3922,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/semi-marathon-boucle-de-seine-2027/running-course-a-pied/1790283994662-1",
+    "eventLink": "https://www.klikego.com/inscription/semi-marathon-boucle-de-seine-2027/course-a-pied-running/1790283994662-1",
     "name": "Semi Marathon Boucle de Seine"
   },
   {
@@ -3961,7 +3974,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-la-flora-2027/running-course-a-pied/1483067403115-9",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-la-flora-2027/course-a-pied-running/1483067403115-9",
     "name": "Trail de la Flora"
   },
   {
@@ -5071,6 +5084,19 @@
   },
   {
     "place": "unknown",
+    "city": "Erquy",
+    "departementNumber": 22,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 14,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808438400000,
+    "ending": 1808611200000,
+    "eventLink": "https://www.klikego.com/inscription/landes--bruyeres-cap-derquy-cap-frehel-2027/running-course-a-pied-marche-nordique/1571797478057-10",
+    "name": "Landes & Bruyères Cap d'Erquy - Cap Fréhel"
+  },
+  {
+    "place": "unknown",
     "city": "Givenchy en gohelle",
     "departementNumber": 62,
     "eventType": "unknown",
@@ -5695,6 +5721,19 @@
   },
   {
     "place": "unknown",
+    "city": "St aubin de nabirat",
+    "departementNumber": 24,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1810339200000,
+    "ending": 1810339200000,
+    "eventLink": "https://www.klikego.com/inscription/trail-de-saint-aubin-de-nabirat-2027/course-a-pied-running/1768683734031-3",
+    "name": "Trail de Saint Aubin de Nabirat"
+  },
+  {
+    "place": "unknown",
     "city": "Chemire le gaudin",
     "departementNumber": 72,
     "eventType": "unknown",
@@ -5742,7 +5781,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810339200000,
     "ending": 1810425600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-guerledan-2027/running-course-a-pied/1701485071110-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-guerledan-2027/course-a-pied-running/1701485071110-4",
     "name": "Trail de Guerledan"
   },
   {
