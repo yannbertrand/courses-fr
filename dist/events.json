@@ -2458,6 +2458,19 @@
   },
   {
     "place": "unknown",
+    "city": "Pontivy",
+    "departementNumber": 56,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1802563200000,
+    "ending": 1802563200000,
+    "eventLink": "https://www.klikego.com/inscription/gacolor-2027/course-a-pied-running-marche-nordique/1792705989472-1",
+    "name": "GACOLOR"
+  },
+  {
+    "place": "unknown",
     "city": "Mezidon canon",
     "departementNumber": 14,
     "eventType": "unknown",
@@ -2866,7 +2879,7 @@
     "eventType": "trail",
     "numberOfRaceVariants": 19,
     "registrationLink": "https://stmartincourse.wixsite.com/smca",
-    "registrationStatus": "not_open_yet",
+    "registrationStatus": "open",
     "beginning": 1804291200000,
     "ending": 1804377600000,
     "name": "LA MARTINOYENNE",
@@ -3870,7 +3883,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806105600000,
     "ending": 1806105600000,
-    "eventLink": "https://www.klikego.com/inscription/tkb-trail-du-kreiz-breizh-2027/running-course-a-pied/1477908279468-12",
+    "eventLink": "https://www.klikego.com/inscription/tkb-trail-du-kreiz-breizh-2027/course-a-pied-running/1477908279468-12",
     "name": "TKB - Trail du Kreiz Breizh 2027"
   },
   {
