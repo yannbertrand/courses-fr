@@ -9,7 +9,7 @@
     "registrationStatus": "unknown",
     "beginning": 1769904000000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/paris-master-circuit-connecte-2026/running-course-a-pied/1735944710198-5",
+    "eventLink": "https://www.klikego.com/inscription/paris-master-circuit-connecte-2026/course-a-pied-running/1735944710198-5",
     "name": "Paris Master Circuit - Connecté 2026"
   },
   {
@@ -139,7 +139,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797033600000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-de-noel-de-malemort-2026/running-course-a-pied/1623202731927-5",
+    "eventLink": "https://www.klikego.com/inscription/corrida-de-noel-de-malemort-2026/course-a-pied-running/1623202731927-5",
     "name": "Corrida de Noël de malemort 2026"
   },
   {
@@ -178,7 +178,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797033600000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-quintinaise-2026/running-course-a-pied/1755033064048-2",
+    "eventLink": "https://www.klikego.com/inscription/corrida-quintinaise-2026/course-a-pied-running/1755033064048-2",
     "name": "Corrida Quintinaise"
   },
   {
@@ -243,7 +243,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797033600000,
     "ending": 1797033600000,
-    "eventLink": "https://www.klikego.com/inscription/nocturnes-entre-plages-et-chemins-creux-2026/running-course-a-pied/1361506947442-20",
+    "eventLink": "https://www.klikego.com/inscription/nocturnes-entre-plages-et-chemins-creux-2026/course-a-pied-running/1361506947442-20",
     "name": "Nocturnes Entre Plages et Chemins Creux"
   },
   {
@@ -464,7 +464,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797120000000,
     "ending": 1797120000000,
-    "eventLink": "https://www.klikego.com/inscription/la-corrida-cessonnaise-2026/running-course-a-pied/1716926134149-3",
+    "eventLink": "https://www.klikego.com/inscription/la-corrida-cessonnaise-2026/course-a-pied-running/1716926134149-3",
     "name": "La Corrida Cessonnaise 2026"
   },
   {
@@ -477,7 +477,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797120000000,
     "ending": 1797120000000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-de-noel-de-st-edern-2026/running-course-a-pied/1787682863879-1",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-de-noel-de-st-edern-2026/course-a-pied-running/1787682863879-1",
     "name": "Les Foulées de Noël de St Edern"
   },
   {
@@ -633,7 +633,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797638400000,
     "ending": 1797638400000,
-    "eventLink": "https://www.klikego.com/inscription/la-durtrail-2026/running-course-a-pied/1787000918339-1",
+    "eventLink": "https://www.klikego.com/inscription/la-durtrail-2026/course-a-pied-running/1787000918339-1",
     "name": "La DUR'TRAIL"
   },
   {
@@ -698,7 +698,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797638400000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/la-didermen-2026/running-course-a-pied/1791226343449-1",
+    "eventLink": "https://www.klikego.com/inscription/la-didermen-2026/course-a-pied-running/1791226343449-1",
     "name": "La DIDERMEN"
   },
   {
@@ -815,7 +815,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797724800000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pere-noel-2026/running-course-a-pied/jceb_1353799518037-29",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pere-noel-2026/course-a-pied-running/jceb_1353799518037-29",
     "name": "LES FOULEES DU PERE NOEL 2026"
   },
   {
@@ -973,6 +973,19 @@
     "ending": 1798329600000,
     "eventLink": "https://www.klikego.com/inscription/la-corrida-de-quimper-29eme-edition-2026/running-course-a-pied/1477035945696-18",
     "name": "La Corrida de Quimper - 29ème édition"
+  },
+  {
+    "place": "unknown",
+    "city": "Polminhac",
+    "departementNumber": 15,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1798329600000,
+    "ending": 1798329600000,
+    "eventLink": "https://www.klikego.com/inscription/rando-trail-de-noel-2026/running-course-a-pied-marche-nordique/1740687556960-6",
+    "name": "Rando Trail de Noël"
   },
   {
     "place": "unknown",
@@ -1283,7 +1296,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800057600000,
     "ending": 1800144000000,
-    "eventLink": "https://www.klikego.com/inscription/inscription-bol-dair-2027/running-course-a-pied/1740975965646-5",
+    "eventLink": "https://www.klikego.com/inscription/inscription-bol-dair-2027/course-a-pied-running/1740975965646-5",
     "name": "Inscription bol d'air 2027"
   },
   {
@@ -1324,6 +1337,19 @@
     "ending": 1800144000000,
     "eventLink": "https://www.klikego.com/inscription/trail-du-pecharmant-2027/running-course-a-pied/1726102705683-3",
     "name": "Trail du Pécharmant 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Versailles",
+    "departementNumber": 78,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1800144000000,
+    "ending": 1800144000000,
+    "eventLink": "https://www.klikego.com/inscription/bike--run-du-roi-2027/triathlon/1795484327187-1",
+    "name": "Bike & Run du Roi"
   },
   {
     "place": "unknown",
@@ -1387,7 +1413,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800144000000,
     "ending": 1800144000000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-la-pierre-fendue-2027/running-course-a-pied/1474596215398-11",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-la-pierre-fendue-2027/course-a-pied-running/1474596215398-11",
     "name": "Trail de la pierre fendue"
   },
   {
@@ -1491,7 +1517,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800662400000,
     "ending": 1800662400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-nocturne-de-graces-2027/running-course-a-pied/1756078590644-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-nocturne-de-graces-2027/course-a-pied-running/1756078590644-4",
     "name": "TRAIL NOCTURNE DE GRACES"
   },
   {
@@ -1556,7 +1582,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800748800000,
     "ending": 1800748800000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-clocher-tors-2027/running-course-a-pied/1430427100346-12",
+    "eventLink": "https://www.klikego.com/inscription/trail-du-clocher-tors-2027/course-a-pied-running/1430427100346-12",
     "name": "Trail du clocher Tors"
   },
   {
@@ -1608,7 +1634,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801267200000,
     "ending": 1801267200000,
-    "eventLink": "https://www.klikego.com/inscription/orientation-chateaugiron-2027/running-course-a-pied/1419295170205-49",
+    "eventLink": "https://www.klikego.com/inscription/orientation-chateaugiron-2027/course-a-pied-running/1419295170205-49",
     "name": "ORIENTATION CHATEAUGIRON"
   },
   {
@@ -1634,7 +1660,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801267200000,
     "ending": 1801353600000,
-    "eventLink": "https://www.klikego.com/inscription/roctrail-2027/running-course-a-pied/1634076845704-9",
+    "eventLink": "https://www.klikego.com/inscription/roctrail-2027/course-a-pied-running/1634076845704-9",
     "name": "Roc'trail 2027"
   },
   {
@@ -1868,7 +1894,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801958400000,
     "ending": 1801958400000,
-    "eventLink": "https://www.klikego.com/inscription/foulees-landerneennes-challenge-de-lelorn-2027/running-course-a-pied/1577693427059-8",
+    "eventLink": "https://www.klikego.com/inscription/foulees-landerneennes-challenge-de-lelorn-2027/course-a-pied-running/1577693427059-8",
     "name": "Foulées Landernéennes - Challenge de l'Elorn"
   },
   {
@@ -2141,7 +2167,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802563200000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/course-solidaire-des-gayeulles-2027/running-course-a-pied/1792613693713-1",
+    "eventLink": "https://www.klikego.com/inscription/course-solidaire-des-gayeulles-2027/course-a-pied-running/1792613693713-1",
     "name": "Course Solidaire des Gayeulles 2027"
   },
   {
@@ -2349,7 +2375,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803168000000,
     "ending": 1803168000000,
-    "eventLink": "https://www.klikego.com/inscription/la-guengataise-2027/running-course-a-pied/1482479888423-11",
+    "eventLink": "https://www.klikego.com/inscription/la-guengataise-2027/course-a-pied-running/1482479888423-11",
     "name": "La Guengataise"
   },
   {
@@ -2388,7 +2414,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803686400000,
     "ending": 1803686400000,
-    "eventLink": "https://www.klikego.com/inscription/foulees-saint-gilloises-2027--20eme-edition/running-course-a-pied/1260829885238-17",
+    "eventLink": "https://www.klikego.com/inscription/foulees-saint-gilloises-2027--20eme-edition/course-a-pied-running/1260829885238-17",
     "name": "Foulées Saint-Gilloises 2027 : 20ème édition"
   },
   {
@@ -3017,6 +3043,19 @@
   },
   {
     "place": "unknown",
+    "city": "ALLOUVILLE-BELLEFOSSE",
+    "departementNumber": 76,
+    "eventType": "running",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "http://www.cacauchois.com/index.php/nos-organisations/relais-du-chene",
+    "registrationStatus": "open",
+    "beginning": 1804982400000,
+    "ending": 1804982400000,
+    "name": "FOULÉES DU CHÊNE",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3276"
+  },
+  {
+    "place": "unknown",
     "city": "Fouesnant",
     "departementNumber": 29,
     "eventType": "unknown",
@@ -3066,6 +3105,19 @@
     "ending": 1804982400000,
     "eventLink": "https://www.klikego.com/inscription/les-10h-naon-backyard-2027/running-course-a-pied/1793414905300-1",
     "name": "Les 10H NAON #Backyard"
+  },
+  {
+    "place": "unknown",
+    "city": "Miniac morvan",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1804982400000,
+    "ending": 1804982400000,
+    "eventLink": "https://www.klikego.com/inscription/les-defoules-de-miniac-morvan-2027/running-course-a-pied/1365811298621-15",
+    "name": "Les Défoulés de Miniac-Morvan"
   },
   {
     "place": "unknown",
@@ -3142,7 +3194,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-pays-des-fous-2027/running-course-a-pied/1672172333679-5",
+    "eventLink": "https://www.klikego.com/inscription/trail-du-pays-des-fous-2027/course-a-pied-running/1672172333679-5",
     "name": "Trail du Pays des Fous"
   },
   {
@@ -3389,7 +3441,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-de-lespace-2027/running-course-a-pied/1787878066543-2",
+    "eventLink": "https://www.klikego.com/inscription/marathon-de-lespace-2027/course-a-pied-running/1787878066543-2",
     "name": "Marathon de l'Espace 2027"
   },
   {
@@ -3415,7 +3467,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/popin-trail-2027/running-course-a-pied/1794204767454-1",
+    "eventLink": "https://www.klikego.com/inscription/popin-trail-2027/course-a-pied-running/1794204767454-1",
     "name": "Pop'In TRAIL 2027"
   },
   {
@@ -3545,7 +3597,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-cerises-2027/running-course-a-pied/1478005046276-11",
+    "eventLink": "https://www.klikego.com/inscription/trail-des-cerises-2027/course-a-pied-running/1478005046276-11",
     "name": "Trail des Cerises"
   },
   {
@@ -3597,8 +3649,21 @@
     "registrationStatus": "unknown",
     "beginning": 1806105600000,
     "ending": 1806105600000,
-    "eventLink": "https://www.klikego.com/inscription/les-boucles-mauves-2027/running-course-a-pied/1733522247052-3",
+    "eventLink": "https://www.klikego.com/inscription/les-boucles-mauves-2027/course-a-pied-running/1733522247052-3",
     "name": "Les Boucles Mauves"
+  },
+  {
+    "place": "unknown",
+    "city": "Ars en re",
+    "departementNumber": 17,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1806105600000,
+    "ending": 1806105600000,
+    "eventLink": "https://www.klikego.com/inscription/les-pieds-sales-de-lile-de-re-2027/course-a-pied-running/1767214390657-2",
+    "name": "Les Pieds Salés de l'ile de Ré"
   },
   {
     "place": "unknown",
@@ -3770,6 +3835,19 @@
     "name": "LES FOULEES ATLANTISPORT, TRAILS"
   },
   {
+    "place": "unknown",
+    "city": "St astier",
+    "departementNumber": 24,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1806192000000,
+    "ending": 1806192000000,
+    "eventLink": "https://www.klikego.com/inscription/marathon-trail-perigord-blanc-2027/course-a-pied-running/1725587953930-9",
+    "name": "Marathon Trail Périgord Blanc 2027"
+  },
+  {
     "place": "Allée des sport",
     "city": "Le Fief-Sauvin",
     "departementNumber": 49,
@@ -3857,7 +3935,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806624000000,
     "ending": 1806710400000,
-    "eventLink": "https://www.klikego.com/inscription/la-verda-trail-de-berric-2027/running-course-a-pied/1417677835604-14",
+    "eventLink": "https://www.klikego.com/inscription/la-verda-trail-de-berric-2027/course-a-pied-running/1417677835604-14",
     "name": "La Verda - Trail de Berric"
   },
   {
@@ -3974,7 +4052,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/ar-meilhou-glaz-trail-kemper-2027/running-course-a-pied/1470183506201-13",
+    "eventLink": "https://www.klikego.com/inscription/ar-meilhou-glaz-trail-kemper-2027/course-a-pied-running/1470183506201-13",
     "name": "Ar Meilhou Glaz Trail - Kemper"
   },
   {
@@ -4221,7 +4299,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807315200000,
     "ending": 1807315200000,
-    "eventLink": "https://www.klikego.com/inscription/delta-race-paris-2027/running-course-a-pied/1790031691736-1",
+    "eventLink": "https://www.klikego.com/inscription/delta-race-paris-2027/course-a-pied-running/1790031691736-1",
     "name": "DELTA RACE PARIS 2027"
   },
   {
@@ -4260,7 +4338,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807315200000,
     "ending": 1807315200000,
-    "eventLink": "https://www.klikego.com/inscription/report-marathon-vert-rennes-groupe-interaction-2026-2027/running-course-a-pied/1284761384288-44",
+    "eventLink": "https://www.klikego.com/inscription/report-marathon-vert-rennes-groupe-interaction-2026-2027/course-a-pied-running/1284761384288-44",
     "name": "REPORT - Marathon Vert Rennes Groupe Interaction 2026"
   },
   {
@@ -4421,6 +4499,19 @@
   },
   {
     "place": "unknown",
+    "city": "Tremons",
+    "departementNumber": 47,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1807401600000,
+    "ending": 1807401600000,
+    "eventLink": "https://www.klikego.com/inscription/trail-des-3-monts-2027/course-a-pied-running/1795487977644-1",
+    "name": "Trail des 3 monts"
+  },
+  {
+    "place": "unknown",
     "city": "Frise",
     "departementNumber": 80,
     "eventType": "unknown",
@@ -4434,6 +4525,19 @@
   },
   {
     "place": "unknown",
+    "city": "Doue la fontaine",
+    "departementNumber": 49,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1807401600000,
+    "ending": 1807401600000,
+    "eventLink": "https://www.klikego.com/inscription/urban-trail-des-faluns-2027/course-a-pied-running/1792459289903-1",
+    "name": "Urban Trail Des Faluns"
+  },
+  {
+    "place": "unknown",
     "city": "Lanvollon",
     "departementNumber": 22,
     "eventType": "unknown",
@@ -4442,7 +4546,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807833600000,
     "ending": 1807833600000,
-    "eventLink": "https://www.klikego.com/inscription/les-boucles-de-lanvollon-2027/running-course-a-pied/1794281014999-1",
+    "eventLink": "https://www.klikego.com/inscription/les-boucles-de-lanvollon-2027/course-a-pied-running/1794281014999-1",
     "name": "Les boucles de lanvollon"
   },
   {
@@ -4476,12 +4580,12 @@
     "city": "St vincent sur oust",
     "departementNumber": 56,
     "eventType": "unknown",
-    "numberOfRaceVariants": 3,
+    "numberOfRaceVariants": 6,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1807920000000,
     "ending": 1807920000000,
-    "eventLink": "https://www.klikego.com/inscription/tiken-trail-2027/running-course-a-pied/1717731190286-5",
+    "eventLink": "https://www.klikego.com/inscription/tiken-trail-2027/course-a-pied-running/1717731190286-5",
     "name": "Tiken Trail"
   },
   {
@@ -4590,6 +4694,19 @@
   },
   {
     "place": "unknown",
+    "city": "Vitre",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808438400000,
+    "ending": 1808438400000,
+    "eventLink": "https://www.klikego.com/inscription/les-medievales-2027/course-a-pied-running/1538122808562-8",
+    "name": "Les Médiévales"
+  },
+  {
+    "place": "unknown",
     "city": "Commana",
     "departementNumber": 29,
     "eventType": "unknown",
@@ -4598,7 +4715,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808438400000,
     "ending": 1808524800000,
-    "eventLink": "https://www.klikego.com/inscription/ultra-trail-des-monts-darree-utma-2027/running-course-a-pied/1748916984787-4",
+    "eventLink": "https://www.klikego.com/inscription/ultra-trail-des-monts-darree-utma-2027/course-a-pied-running/1748916984787-4",
     "name": "Ultra Trail des Monts d'Arrée (UTMA)"
   },
   {
@@ -4678,6 +4795,19 @@
     "ending": 1808611200000,
     "eventLink": "https://www.klikego.com/inscription/triathlon-de-lacanau-2027/triathlon/1786581153980-1",
     "name": "Triathlon de Lacanau 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Plomeur",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808611200000,
+    "ending": 1808611200000,
+    "eventLink": "https://www.klikego.com/inscription/36eme-foulees-de-plomeur-2027/course-a-pied-running/1470808373553-11",
+    "name": "36ème Foulées de Plomeur"
   },
   {
     "place": "unknown",
@@ -4769,6 +4899,19 @@
     "ending": 1808611200000,
     "eventLink": "https://www.klikego.com/inscription/melec-trail-2027/running-course-a-pied/1712530634629-5",
     "name": "Melec trail"
+  },
+  {
+    "place": "unknown",
+    "city": "Bergerac",
+    "departementNumber": 24,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808611200000,
+    "ending": 1808611200000,
+    "eventLink": "https://www.klikego.com/inscription/mile--5--10km-intersport-bergerac-2027/course-a-pied-running/1735779952196-4",
+    "name": "Mile / 5 / 10km Intersport Bergerac 2027"
   },
   {
     "place": "unknown",
@@ -5616,6 +5759,19 @@
     "name": "Les Echappées Nature"
   },
   {
+    "place": "unknown",
+    "city": "St pardoux la riviere",
+    "departementNumber": 24,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1811030400000,
+    "ending": 1811030400000,
+    "eventLink": "https://www.klikego.com/inscription/marathon-trail-perigord-vert-2027/course-a-pied-running/1725587953930-10",
+    "name": "Marathon Trail Périgord Vert 2027"
+  },
+  {
     "place": "Site des Chateliers",
     "city": "Mayenne",
     "departementNumber": 53,
@@ -6158,7 +6314,7 @@
     "registrationStatus": "unknown",
     "beginning": 1812758400000,
     "ending": 1812758400000,
-    "eventLink": "https://www.klikego.com/inscription/la-elle--lui-35-26eme-edition-2027/running-course-a-pied/1451954645670-11",
+    "eventLink": "https://www.klikego.com/inscription/la-elle--lui-35-26eme-edition-2027/course-a-pied-running/1451954645670-11",
     "name": "La ELLE & LUI 35 - 26ème édition"
   },
   {
