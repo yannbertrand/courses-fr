@@ -39,6 +39,19 @@
     "name": "Cross de Matoury 2000"
   },
   {
+    "place": "Plaine des Sports La Garosse",
+    "city": "Saint-Sauveur",
+    "departementNumber": 33,
+    "eventType": "course_a_pied",
+    "numberOfRaceVariants": "unknown",
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1796947200000,
+    "ending": 1796947200000,
+    "name": "Championnat de France UGSEL",
+    "eventLink": "https://www.timepulse.fr/calendrier/voir/3665/championnat-de-france-ugsel-saint-sauveur"
+  },
+  {
     "place": "unknown",
     "city": "Landivisiau",
     "departementNumber": 29,
@@ -1465,7 +1478,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800662400000,
     "ending": 1800662400000,
-    "eventLink": "https://www.klikego.com/inscription/lhivernale-de-la-grande-champagne-2027/running-course-a-pied/1666821547546-8",
+    "eventLink": "https://www.klikego.com/inscription/lhivernale-de-la-grande-champagne-2027/course-a-pied-running/1666821547546-8",
     "name": "L'HIVERNALE DE LA GRANDE CHAMPAGNE 2027"
   },
   {
@@ -2115,8 +2128,8 @@
     "registrationStatus": "unknown",
     "beginning": 1802476800000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/18eme-trail-de-lavault-ste-anne-et-de-montlucon-communaute-03-2027/running-course-a-pied/1362022700551-13",
-    "name": "18ème TRAIL de Lavault-Ste-Anne et de Montluçon Communauté (03)"
+    "eventLink": "https://www.klikego.com/inscription/19eme-trail-de-lavault-ste-anne-et-de-montlucon-communaute-03-2027/course-a-pied-running/1362022700551-13",
+    "name": "19ème TRAIL de Lavault-Ste-Anne et de Montluçon Communauté (03)"
   },
   {
     "place": "unknown",
@@ -2405,6 +2418,19 @@
     "name": "Semi-Marathon du Finistère"
   },
   {
+    "place": "unknown",
+    "city": "Locquemeau",
+    "departementNumber": 22,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1803168000000,
+    "ending": 1803168000000,
+    "eventLink": "https://www.klikego.com/inscription/trail-des-petits-sardiniers-2027/course-a-pied-running/1795152505270-1",
+    "name": "Trail des Petits Sardiniers"
+  },
+  {
     "place": "La Boissiere de Montaigu, la ronde, Complexe sportif",
     "city": "La Boissière-de-Montaigu",
     "departementNumber": 85,
@@ -2427,7 +2453,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803686400000,
     "ending": 1803686400000,
-    "eventLink": "https://www.klikego.com/inscription/foulees-saint-gilloises-2027--20eme-edition/running-course-a-pied/1260829885238-17",
+    "eventLink": "https://www.klikego.com/inscription/foulees-saint-gilloises-2027--20eme-edition/course-a-pied-running/1260829885238-17",
     "name": "Foulées Saint-Gilloises 2027 : 20ème édition"
   },
   {
@@ -2718,6 +2744,19 @@
   },
   {
     "place": "unknown",
+    "city": "Tremeven",
+    "departementNumber": 22,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1804377600000,
+    "ending": 1804377600000,
+    "eventLink": "https://www.klikego.com/inscription/la-cyclo-de-letoile--letoile-de-tressignaux-contre-le-cancer-2027/cyclo/vtt/1730491530693-4",
+    "name": "La cyclo de l'Etoile ( L'Etoile de Tressignaux contre le cancer)"
+  },
+  {
+    "place": "unknown",
     "city": "Le relecq kerhuon",
     "departementNumber": 29,
     "eventType": "unknown",
@@ -2947,7 +2986,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804896000000,
     "ending": 1804896000000,
-    "eventLink": "https://www.klikego.com/inscription/apollo-trail-2027/running-course-a-pied/1588202295637-6",
+    "eventLink": "https://www.klikego.com/inscription/apollo-trail-2027/course-a-pied-running/1588202295637-6",
     "name": "Apollo Trail"
   },
   {
@@ -3454,7 +3493,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/running-course-a-pied/1699681901237-4",
+    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/course-a-pied-running/1699681901237-4",
     "name": "Ekiden de Touraine 2027"
   },
   {
@@ -3753,7 +3792,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806105600000,
     "ending": 1806105600000,
-    "eventLink": "https://www.klikego.com/inscription/le-bardoiz-trail-2027/running-course-a-pied/1761997591209-3",
+    "eventLink": "https://www.klikego.com/inscription/le-bardoiz-trail-2027/course-a-pied-running/1761997591209-3",
     "name": "Le Bard'oiz Trail"
   },
   {
@@ -5313,7 +5352,7 @@
     "registrationStatus": "unknown",
     "beginning": 1809129600000,
     "ending": 1809129600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-la-salamandre-2027/running-course-a-pied/1705098784610-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-la-salamandre-2027/course-a-pied-running/1705098784610-4",
     "name": "Trail de la Salamandre"
   },
   {
@@ -5378,7 +5417,7 @@
     "registrationStatus": "unknown",
     "beginning": 1809129600000,
     "ending": 1809216000000,
-    "eventLink": "https://www.klikego.com/inscription/la-backyard-de-la-presquile-2027/running-course-a-pied/1788834191739-1",
+    "eventLink": "https://www.klikego.com/inscription/la-backyard-de-la-presquile-2027/course-a-pied-running/1788834191739-1",
     "name": "La Backyard de la Presqu'ile"
   },
   {
@@ -5898,7 +5937,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810944000000,
     "ending": 1810944000000,
-    "eventLink": "https://www.klikego.com/inscription/10h-de-kerveatoux-2027/running-course-a-pied/1793843545848-1",
+    "eventLink": "https://www.klikego.com/inscription/10h-de-kerveatoux-2027/course-a-pied-running/1793843545848-1",
     "name": "10h de Kervéatoux"
   },
   {
@@ -6652,7 +6691,7 @@
     "registrationStatus": "unknown",
     "beginning": 1812758400000,
     "ending": 1812758400000,
-    "eventLink": "https://www.klikego.com/inscription/la-elle--lui-35-26eme-edition-2027/running-course-a-pied/1451954645670-11",
+    "eventLink": "https://www.klikego.com/inscription/la-elle--lui-35-26eme-edition-2027/course-a-pied-running/1451954645670-11",
     "name": "La ELLE & LUI 35 - 26ème édition"
   },
   {
