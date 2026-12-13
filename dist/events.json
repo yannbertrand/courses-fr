@@ -52,19 +52,6 @@
     "name": "WEEKEND-OFF - Stage sur les hauteurs du Pays de Redon"
   },
   {
-    "place": "Avenue du Général de Lamoricière",
-    "city": "Saint-Philbert-de-Grand-Lieu",
-    "departementNumber": 44,
-    "eventType": "course_a_pied",
-    "numberOfRaceVariants": "unknown",
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1797033600000,
-    "ending": 1797033600000,
-    "name": "Phil' Run de Noël",
-    "eventLink": "https://www.timepulse.fr/evenements/voir/3514/phil-run-de-noel-saint-philbert-de-grand-lieu"
-  },
-  {
     "place": "unknown",
     "city": "LE POIRE SUR VIE",
     "departementNumber": 85,
@@ -3251,6 +3238,19 @@
   },
   {
     "place": "unknown",
+    "city": "Bruniquel",
+    "departementNumber": 82,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1805500800000,
+    "ending": 1805587200000,
+    "eventLink": "https://www.klikego.com/inscription/neandertrail-2027/running-course-a-pied/1793067963436-1",
+    "name": "NeanderTrail"
+  },
+  {
+    "place": "unknown",
     "city": "Fougeres",
     "departementNumber": 35,
     "eventType": "unknown",
@@ -6043,19 +6043,6 @@
     "ending": 1811030400000,
     "eventLink": "https://www.klikego.com/inscription/trail-des-rives-du-blavet-2027/running-course-a-pied/1476152242590-13",
     "name": "TRAIL DES RIVES DU BLAVET"
-  },
-  {
-    "place": "unknown",
-    "city": "L honor de cos",
-    "departementNumber": 82,
-    "eventType": "unknown",
-    "numberOfRaceVariants": 7,
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1811030400000,
-    "ending": 1811030400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-lou-2027/running-course-a-pied/1793067963436-1",
-    "name": "Trail du Lou"
   },
   {
     "place": "Place Napoléon",
