@@ -1621,7 +1621,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802476800000,
     "ending": 1802476800000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-chanterac-2027/running-course-a-pied/1636602887460-6",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-chanterac-2027/course-a-pied-running/1636602887460-6",
     "name": "TRAIL DE CHANTERAC 2027"
   },
   {
@@ -4902,6 +4902,19 @@
   },
   {
     "place": "unknown",
+    "city": "Bugeat",
+    "departementNumber": 19,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 5,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808524800000,
+    "ending": 1808524800000,
+    "eventLink": "https://www.klikego.com/inscription/trail-des-millevaches-monedieres-2027/running-course-a-pied-marche-nordique/1638997816334-6",
+    "name": "Trail des Millevaches Monédières 2027"
+  },
+  {
+    "place": "unknown",
     "city": "St quentin sur le homme",
     "departementNumber": 50,
     "eventType": "unknown",
@@ -5120,6 +5133,19 @@
     "ending": 1808611200000,
     "name": "Trail de la Carrière",
     "eventLink": "https://www.timepulse.fr/evenements/voir/3617/trail-de-la-carriere-petit-mars"
+  },
+  {
+    "place": "unknown",
+    "city": "St barnabe",
+    "departementNumber": 22,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 5,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808611200000,
+    "ending": 1808611200000,
+    "eventLink": "https://www.klikego.com/inscription/trail-de-la-micheline-2027/course-a-pied-running/1481476307794-15",
+    "name": "Trail de la Micheline"
   },
   {
     "place": "unknown",
@@ -5435,6 +5461,19 @@
   },
   {
     "place": "unknown",
+    "city": "Crozon",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1809561600000,
+    "ending": 1809561600000,
+    "eventLink": "https://www.klikego.com/inscription/trail-la-presquilienne-2027/course-a-pied-running/1485325915060-9",
+    "name": "TRAIL LA PRESQU'ILIENNE"
+  },
+  {
+    "place": "unknown",
     "city": "Le barcares",
     "departementNumber": 66,
     "eventType": "unknown",
@@ -5643,6 +5682,19 @@
   },
   {
     "place": "unknown",
+    "city": "La chapelle bouexic",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1810339200000,
+    "ending": 1810339200000,
+    "eventLink": "https://www.klikego.com/inscription/trail-du-bouexic-2027/course-a-pied-running/1783664115268-1",
+    "name": "Trail du Bouëxic"
+  },
+  {
+    "place": "unknown",
     "city": "Terrasson la villedieu",
     "departementNumber": 24,
     "eventType": "unknown",
@@ -5703,7 +5755,7 @@
     "registrationStatus": "open",
     "beginning": 1810425600000,
     "ending": 1810425600000,
-    "name": "Course Nature Le Croisic",
+    "name": "Course Nature le Croisic",
     "eventLink": "https://www.timepulse.fr/evenements/voir/3636/course-nature-le-croisic-le-croisic"
   },
   {
@@ -6189,6 +6241,19 @@
   },
   {
     "place": "unknown",
+    "city": "Goven",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1811548800000,
+    "ending": 1811548800000,
+    "eventLink": "https://www.klikego.com/inscription/mfrkilimandjaro2028-2027/course-a-pied-running/1769736103754-2",
+    "name": "mfr.kilimandjaro.2028"
+  },
+  {
+    "place": "unknown",
     "city": "St jean de la motte",
     "departementNumber": 72,
     "eventType": "unknown",
@@ -6522,7 +6587,7 @@
     "registrationStatus": "unknown",
     "beginning": 1812240000000,
     "ending": 1812240000000,
-    "eventLink": "https://www.klikego.com/inscription/backyard-plurien-les-arrete-2027/running-course-a-pied/1795206189486-1",
+    "eventLink": "https://www.klikego.com/inscription/backyard-plurien-les-arrete-2027/course-a-pied-running/1795206189486-1",
     "name": "Backyard Plurien Les Arrête"
   },
   {
@@ -6652,7 +6717,7 @@
     "registrationStatus": "unknown",
     "beginning": 1812758400000,
     "ending": 1812758400000,
-    "eventLink": "https://www.klikego.com/inscription/entre-terre-et-golfe-2027/running-course-a-pied/1484537973734-9",
+    "eventLink": "https://www.klikego.com/inscription/entre-terre-et-golfe-2027/course-a-pied-running/1484537973734-9",
     "name": "Entre Terre et Golfe"
   },
   {
