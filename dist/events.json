@@ -238,12 +238,12 @@
     "city": "Abbeville",
     "departementNumber": 80,
     "eventType": "unknown",
-    "numberOfRaceVariants": 4,
+    "numberOfRaceVariants": 2,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1797724800000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-de-noel-dabbeville-2026/running-course-a-pied/1698798249648-3",
+    "eventLink": "https://www.klikego.com/inscription/corrida-de-noel-dabbeville-2026/course-a-pied-running/1698798249648-3",
     "name": "Corrida de Noël d'Abbeville"
   },
   {
@@ -451,7 +451,7 @@
     "registrationStatus": "unknown",
     "beginning": 1798329600000,
     "ending": 1798329600000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-chateau-gontier-2026/running-course-a-pied/1789369836432-1",
+    "eventLink": "https://www.klikego.com/inscription/corrida-chateau-gontier-2026/course-a-pied-running/1789369836432-1",
     "name": "Corrida Chateau Gontier"
   },
   {
@@ -1790,7 +1790,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802563200000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-cote-sauvage-14-fevrier-2027/running-course-a-pied/1507376567885-10",
+    "eventLink": "https://www.klikego.com/inscription/trail-cote-sauvage-14-fevrier-2027/course-a-pied-running/1507376567885-10",
     "name": "Trail Côte Sauvage 14 février 2027"
   },
   {
@@ -2388,7 +2388,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804377600000,
     "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-seil-2027/running-course-a-pied/1782508428794-1",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-seil-2027/course-a-pied-running/1782508428794-1",
     "name": "Les foulées du Seil"
   },
   {
@@ -2874,6 +2874,19 @@
   },
   {
     "place": "unknown",
+    "city": "Grand champ",
+    "departementNumber": 56,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 5,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1804982400000,
+    "ending": 1804982400000,
+    "eventLink": "https://www.klikego.com/inscription/run-and-bike-2027-18eme-edition/triathlon-running/1422474798785-16",
+    "name": "RUN and BIKE 2027 - 18ème édition"
+  },
+  {
+    "place": "unknown",
     "city": "Salouel",
     "departementNumber": 80,
     "eventType": "unknown",
@@ -2999,7 +3012,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805500800000,
     "ending": 1805500800000,
-    "eventLink": "https://www.klikego.com/inscription/la-douze-bormes-les-mimosas-2027/running-course-a-pied/1760064003476-3",
+    "eventLink": "https://www.klikego.com/inscription/la-douze-bormes-les-mimosas-2027/course-a-pied-running/1760064003476-3",
     "name": "LA DOUZE - BORMES LES MIMOSAS 2027"
   },
   {
@@ -3092,6 +3105,19 @@
     "ending": 1805587200000,
     "eventLink": "https://www.klikego.com/inscription/neandertrail-2027/running-course-a-pied/1793067963436-1",
     "name": "NeanderTrail"
+  },
+  {
+    "place": "unknown",
+    "city": "Abbeville",
+    "departementNumber": 80,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1805587200000,
+    "ending": 1805587200000,
+    "eventLink": "https://www.klikego.com/inscription/6-heures-dabbeville-2027/course-a-pied-running/1703912235245-4",
+    "name": "6 heures d'Abbeville"
   },
   {
     "place": "unknown",
@@ -3467,7 +3493,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806019200000,
     "ending": 1806192000000,
-    "eventLink": "https://www.klikego.com/inscription/la-1231-caldera-trail-2027/running-course-a-pied/1580757785804-13",
+    "eventLink": "https://www.klikego.com/inscription/la-1231-caldera-trail-2027/course-a-pied-running/1580757785804-13",
     "name": "la 1231 Caldera Trail"
   },
   {
@@ -3560,6 +3586,19 @@
     "ending": 1806105600000,
     "eventLink": "https://www.klikego.com/inscription/trail-de-la-foret-de-camors-56400-2027/running-course-a-pied-trail-marche-nordique/1471379362162-21",
     "name": "Trail de la forêt de Camors (56400)"
+  },
+  {
+    "place": "unknown",
+    "city": "Andel",
+    "departementNumber": 22,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1806105600000,
+    "ending": 1806105600000,
+    "eventLink": "https://www.klikego.com/inscription/trail-du-gouessant-2027/course-a-pied-running/1768010973646-2",
+    "name": "Trail du Gouessant"
   },
   {
     "place": "unknown",
@@ -3805,7 +3844,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806278400000,
     "ending": 1806278400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-urbain-7-dhonneur-2027/running-course-a-pied/1757828106805-2",
+    "eventLink": "https://www.klikego.com/inscription/trail-urbain-7-dhonneur-2027/course-a-pied-running/1757828106805-2",
     "name": "Trail Urbain 7 d'honneur"
   },
   {
@@ -3831,7 +3870,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806710400000,
     "ending": 1806710400000,
-    "eventLink": "https://www.klikego.com/inscription/100km-n07-marathon-semi-marathon-de-crevin-et-la-crevinoise-2027/running-course-a-pied/1516494105802-20",
+    "eventLink": "https://www.klikego.com/inscription/100km-n07-marathon-semi-marathon-de-crevin-et-la-crevinoise-2027/course-a-pied-running/1516494105802-20",
     "name": "100km N°07, Marathon, Semi-Marathon de Crevin et La Crevinoise"
   },
   {
@@ -3870,7 +3909,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806710400000,
     "ending": 1806710400000,
-    "eventLink": "https://www.klikego.com/inscription/meeting-douverture-des-championnats-de-france-du-10-000-m--1-000-m--10-000-m-open-2027/running-course-a-pied/1702417514890-9",
+    "eventLink": "https://www.klikego.com/inscription/meeting-douverture-des-championnats-de-france-du-10-000-m--1-000-m--10-000-m-open-2027/course-a-pied-running/1702417514890-9",
     "name": "Meeting d'ouverture des Championnats de France du 10 000 m — 1 000 m & 10 000 m Open"
   },
   {
@@ -3883,7 +3922,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806710400000,
     "ending": 1806710400000,
-    "eventLink": "https://www.klikego.com/inscription/rolands-beer-run--2eme-edition-2027/running-course-a-pied/1766914269401-2",
+    "eventLink": "https://www.klikego.com/inscription/rolands-beer-run--2eme-edition-2027/course-a-pied-running/1766914269401-2",
     "name": "Roland's Beer Run  2ème Edition"
   },
   {
@@ -4104,7 +4143,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/la-bas-la-laita-38eme-edition-2027/running-course-a-pied/1488158037969-13",
+    "eventLink": "https://www.klikego.com/inscription/la-bas-la-laita-38eme-edition-2027/course-a-pied-running/1488158037969-13",
     "name": "La Bas La Laita (38ème Edition)"
   },
   {
@@ -4247,7 +4286,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-labbaye-2027/running-course-a-pied/1455511794685-13",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-labbaye-2027/course-a-pied-running/1455511794685-13",
     "name": "Trail de l'Abbaye"
   },
   {
@@ -4863,6 +4902,19 @@
   },
   {
     "place": "unknown",
+    "city": "St quentin sur le homme",
+    "departementNumber": 50,
+    "eventType": "unknown",
+    "numberOfRaceVariants": "unknown",
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808524800000,
+    "ending": 1808524800000,
+    "eventLink": "https://www.klikego.com/inscription/trail-du-lait-bouilli-2027/running-course-a-pied/1795768150877-1",
+    "name": "Trail du Lait Bouilli"
+  },
+  {
+    "place": "unknown",
     "city": "Damgan",
     "departementNumber": 56,
     "eventType": "unknown",
@@ -4975,7 +5027,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808611200000,
     "ending": 1808611200000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-lions-2027/running-course-a-pied/1768944136640-2",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-lions-2027/course-a-pied-running/1768944136640-2",
     "name": "LES FOULEES DU LIONS"
   },
   {
@@ -5261,7 +5313,7 @@
     "registrationStatus": "unknown",
     "beginning": 1809129600000,
     "ending": 1809216000000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-plechatel-2027/running-course-a-pied/1766908410967-2",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-plechatel-2027/course-a-pied-running/1766908410967-2",
     "name": "TRAIL DE PLECHATEL"
   },
   {
@@ -5534,7 +5586,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810339200000,
     "ending": 1810339200000,
-    "eventLink": "https://www.klikego.com/inscription/courir-a-brive-2027/running-course-a-pied/1636602079119-9",
+    "eventLink": "https://www.klikego.com/inscription/courir-a-brive-2027/course-a-pied-running/1636602079119-9",
     "name": "Courir à Brive 2027"
   },
   {
@@ -5820,7 +5872,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810944000000,
     "ending": 1810944000000,
-    "eventLink": "https://www.klikego.com/inscription/la-douze-mont-blanc-passy-2027/running-course-a-pied/1760064003476-2",
+    "eventLink": "https://www.klikego.com/inscription/la-douze-mont-blanc-passy-2027/course-a-pied-running/1760064003476-2",
     "name": "LA DOUZE - MONT-BLANC PASSY 2027"
   },
   {
@@ -6262,7 +6314,7 @@
     "registrationStatus": "unknown",
     "beginning": 1811635200000,
     "ending": 1811635200000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-loudeac-pontivy-2027/running-course-a-pied/1526881753360-10",
+    "eventLink": "https://www.klikego.com/inscription/marathon-loudeac-pontivy-2027/course-a-pied-running/1526881753360-10",
     "name": "MARATHON LOUDÉAC-PONTIVY"
   },
   {
