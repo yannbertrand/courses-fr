@@ -6826,6 +6826,19 @@
   },
   {
     "place": "unknown",
+    "city": "Groix",
+    "departementNumber": 56,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812758400000,
+    "ending": 1812758400000,
+    "eventLink": "https://www.klikego.com/inscription/grosse-gourmande-de-groix-2027/course-a-pied-running/1744402808515-4",
+    "name": "Grosse Gourmande de Groix 2027"
+  },
+  {
+    "place": "unknown",
     "city": "Rennes",
     "departementNumber": 35,
     "eventType": "unknown",
