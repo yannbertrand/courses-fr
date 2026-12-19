@@ -230,7 +230,7 @@
     "registrationStatus": "unknown",
     "beginning": 1797724800000,
     "ending": 1797724800000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-de-noel-dabbeville-2026/running-course-a-pied/1698798249648-3",
+    "eventLink": "https://www.klikego.com/inscription/corrida-de-noel-dabbeville-2026/course-a-pied-running/1698798249648-3",
     "name": "Corrida de Noël d'Abbeville"
   },
   {
@@ -1764,7 +1764,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802563200000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/quintin-ploufragan-2027/running-course-a-pied/1460775591049-36",
+    "eventLink": "https://www.klikego.com/inscription/quintin-ploufragan-2027/course-a-pied-running/1460775591049-36",
     "name": "QUINTIN-PLOUFRAGAN"
   },
   {
@@ -2039,6 +2039,19 @@
     "ending": 1803686400000,
     "eventLink": "https://www.klikego.com/inscription/semi-marathon-et-10-km-de-ploermel-communaute-2027/running-course-a-pied/1447006603897-18",
     "name": "Semi marathon et 10 km de Ploërmel communauté"
+  },
+  {
+    "place": "unknown",
+    "city": "Rostrenen",
+    "departementNumber": 22,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1803686400000,
+    "ending": 1803686400000,
+    "eventLink": "https://www.klikego.com/inscription/trail-rostrenen-2027/course-a-pied-running/1764982477891-2",
+    "name": "Trail ROSTRENEN"
   },
   {
     "place": "unknown",
@@ -4312,7 +4325,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-labbaye-2027/running-course-a-pied/1455511794685-13",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-labbaye-2027/course-a-pied-running/1455511794685-13",
     "name": "Trail de l'Abbaye"
   },
   {
@@ -4535,6 +4548,19 @@
     "ending": 1807401600000,
     "eventLink": "https://www.klikego.com/inscription/la-diagonale-du-four-2027/running-course-a-pied/1575452541791-9",
     "name": "La Diagonale du Four"
+  },
+  {
+    "place": "unknown",
+    "city": "Parthenay de bretagne",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1807401600000,
+    "ending": 1807401600000,
+    "eventLink": "https://www.klikego.com/inscription/la-parthenaisienne-2027/course-a-pied-running/1794857733450-1",
+    "name": "La Parthenaisienne"
   },
   {
     "place": "unknown",
@@ -5360,12 +5386,12 @@
     "city": "Briec",
     "departementNumber": 29,
     "eventType": "unknown",
-    "numberOfRaceVariants": "unknown",
+    "numberOfRaceVariants": 1,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1809129600000,
     "ending": 1809216000000,
-    "eventLink": "https://www.klikego.com/inscription/la-brieg-backyard-2027/running-course-a-pied/1793322715929-1",
+    "eventLink": "https://www.klikego.com/inscription/la-brieg-backyard-2027/course-a-pied-running/1793322715929-1",
     "name": "La Brieg Backyard"
   },
   {
