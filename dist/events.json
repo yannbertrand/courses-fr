@@ -53,19 +53,6 @@
   },
   {
     "place": "unknown",
-    "city": "Pance",
-    "departementNumber": 35,
-    "eventType": "unknown",
-    "numberOfRaceVariants": 2,
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1797552000000,
-    "ending": 1797552000000,
-    "eventLink": "https://www.klikego.com/inscription/courses-de-noel-2026/running-course-a-pied/1361437218343-23",
-    "name": "Courses de Noël"
-  },
-  {
-    "place": "unknown",
     "city": "Cleguerec",
     "departementNumber": 56,
     "eventType": "unknown",
@@ -7538,6 +7525,19 @@
     "ending": 1821916800000,
     "eventLink": "https://www.klikego.com/inscription/marathon-semi-marathon-et-10km-des-ecluses-de-la-mayenne-2027/running-course-a-pied/1427274601681-16",
     "name": "Marathon, Semi-Marathon et 10km des écluses de La Mayenne"
+  },
+  {
+    "place": "unknown",
+    "city": "Grandchamps des fontaines",
+    "departementNumber": 44,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1821916800000,
+    "ending": 1821916800000,
+    "eventLink": "https://www.klikego.com/inscription/virade-grandchamp-2027/running-course-a-pied-marche-nordique/1788677101709-1",
+    "name": "Virade Grandchamp 2027"
   },
   {
     "place": "unknown",
