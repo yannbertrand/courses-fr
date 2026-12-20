@@ -716,6 +716,19 @@
   },
   {
     "place": "unknown",
+    "city": "Tilloloy",
+    "departementNumber": 80,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 5,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1800144000000,
+    "ending": 1800144000000,
+    "eventLink": "https://www.klikego.com/inscription/finale-departementale-de-cross-country-80-2027/course-a-pied-running/1764654359613-3",
+    "name": "FINALE DEPARTEMENTALE DE CROSS COUNTRY 80"
+  },
+  {
+    "place": "unknown",
     "city": "St hilaire de chaleons",
     "departementNumber": 44,
     "eventType": "unknown",
@@ -1772,12 +1785,12 @@
     "city": "Bourg blanc",
     "departementNumber": 29,
     "eventType": "unknown",
-    "numberOfRaceVariants": 2,
+    "numberOfRaceVariants": 5,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1803168000000,
     "ending": 1803168000000,
-    "eventLink": "https://www.klikego.com/inscription/courses-du-lac-2027/running-course-a-pied/1667426464878-5",
+    "eventLink": "https://www.klikego.com/inscription/courses-du-lac-2027/running-course-a-pied-marche-nordique/1667426464878-5",
     "name": "Courses du lac 2027"
   },
   {
@@ -3064,7 +3077,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/running-course-a-pied/1699681901237-4",
+    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/course-a-pied-running/1699681901237-4",
     "name": "Ekiden de Touraine 2027"
   },
   {
@@ -3298,7 +3311,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/semi-marathon-locronan-plogonnec-quimper-2027/running-course-a-pied/1475657277689-16",
+    "eventLink": "https://www.klikego.com/inscription/semi-marathon-locronan-plogonnec-quimper-2027/course-a-pied-running/1475657277689-16",
     "name": "Semi-marathon Locronan Plogonnec Quimper"
   },
   {
@@ -6127,12 +6140,12 @@
     "city": "Bourguebus",
     "departementNumber": 14,
     "eventType": "unknown",
-    "numberOfRaceVariants": 2,
+    "numberOfRaceVariants": 3,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1811030400000,
     "ending": 1811030400000,
-    "eventLink": "https://www.klikego.com/inscription/un-pas-pour-ela-2027/running-course-a-pied/1794881734478-1",
+    "eventLink": "https://www.klikego.com/inscription/un-pas-pour-ela-2027/course-a-pied-running/1794881734478-1",
     "name": "Un pas pour ELA"
   },
   {
