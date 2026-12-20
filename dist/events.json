@@ -1041,6 +1041,19 @@
   },
   {
     "place": "unknown",
+    "city": "Chateaulin",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1801353600000,
+    "ending": 1801353600000,
+    "eventLink": "https://www.klikego.com/inscription/bike--run-de-chateaulin-2027/triathlon/1514661824646-10",
+    "name": "BIKE & RUN de Châteaulin 2027"
+  },
+  {
+    "place": "unknown",
     "city": "Mayenne",
     "departementNumber": 53,
     "eventType": "unknown",
@@ -1257,7 +1270,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801958400000,
     "ending": 1801958400000,
-    "eventLink": "https://www.klikego.com/inscription/19eme-trail-de-trevarez-2027/running-course-a-pied/1511225561595-9",
+    "eventLink": "https://www.klikego.com/inscription/19eme-trail-de-trevarez-2027/course-a-pied-running/1511225561595-9",
     "name": "19ème Trail de Trévarez"
   },
   {
@@ -1785,7 +1798,7 @@
     "city": "Bourg blanc",
     "departementNumber": 29,
     "eventType": "unknown",
-    "numberOfRaceVariants": 5,
+    "numberOfRaceVariants": 4,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1803168000000,
@@ -3441,7 +3454,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806105600000,
     "ending": 1806105600000,
-    "eventLink": "https://www.klikego.com/inscription/le-bardoiz-trail-2027/running-course-a-pied/1761997591209-3",
+    "eventLink": "https://www.klikego.com/inscription/le-bardoiz-trail-2027/course-a-pied-running/1761997591209-3",
     "name": "Le Bard'oiz Trail"
   },
   {
@@ -5487,6 +5500,19 @@
   },
   {
     "place": "unknown",
+    "city": "Gueltas",
+    "departementNumber": 56,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1809734400000,
+    "ending": 1809734400000,
+    "eventLink": "https://www.klikego.com/inscription/trail-de-ladn-2027/course-a-pied-running/1484021834759-11",
+    "name": "TRAIL de l'ADN 2027"
+  },
+  {
+    "place": "unknown",
     "city": "Mezieres sur couesnon",
     "departementNumber": 35,
     "eventType": "unknown",
@@ -6353,7 +6379,7 @@
     "registrationStatus": "unknown",
     "beginning": 1811635200000,
     "ending": 1811635200000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-loudeac-pontivy-2027/running-course-a-pied/1526881753360-10",
+    "eventLink": "https://www.klikego.com/inscription/marathon-loudeac-pontivy-2027/course-a-pied-running/1526881753360-10",
     "name": "MARATHON LOUDÉAC-PONTIVY"
   },
   {
