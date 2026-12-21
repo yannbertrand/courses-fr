@@ -39,45 +39,6 @@
     "name": "Challenge OTT 2027 Jeunes"
   },
   {
-    "place": "Rue du Collège",
-    "city": "Longué-Jumelles",
-    "departementNumber": 49,
-    "eventType": "course_a_pied",
-    "numberOfRaceVariants": "unknown",
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1797724800000,
-    "ending": 1797724800000,
-    "name": "CORRIDA DE LONGUE - 2026",
-    "eventLink": "https://www.timepulse.fr/evenements/voir/3529/corrida-de-longue-2026-longue-jumelles"
-  },
-  {
-    "place": "unknown",
-    "city": "ARGENTRÉ",
-    "departementNumber": 53,
-    "eventType": "running",
-    "numberOfRaceVariants": 17,
-    "registrationLink": "https://www.espace-competition.com/www.argentre.fr/running",
-    "registrationStatus": "closed",
-    "beginning": 1797724800000,
-    "ending": 1797724800000,
-    "name": "L’ARGENTRÉENNE",
-    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3239"
-  },
-  {
-    "place": "ROUTE DE PUCEUL, NOZAY",
-    "city": "Nozay",
-    "departementNumber": 44,
-    "eventType": "course_a_pied",
-    "numberOfRaceVariants": "unknown",
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1797724800000,
-    "ending": 1797724800000,
-    "name": "URBAN TRAIL DES ENFARINÉS",
-    "eventLink": "https://www.timepulse.fr/evenements/voir/3525/urban-trail-des-enfarin-s-nozay"
-  },
-  {
     "place": "unknown",
     "city": "Sable sur sarthe",
     "departementNumber": 72,
