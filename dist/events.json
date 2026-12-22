@@ -126,7 +126,7 @@
     "registrationStatus": "unknown",
     "beginning": 1798329600000,
     "ending": 1798329600000,
-    "eventLink": "https://www.klikego.com/inscription/la-corrida-de-quimper-29eme-edition-2026/running-course-a-pied/1477035945696-18",
+    "eventLink": "https://www.klikego.com/inscription/la-corrida-de-quimper-29eme-edition-2026/course-a-pied-running/1477035945696-18",
     "name": "La Corrida de Quimper - 29ème édition"
   },
   {
@@ -2432,6 +2432,19 @@
   },
   {
     "place": "unknown",
+    "city": "Sarge les le mans",
+    "departementNumber": 72,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1804982400000,
+    "ending": 1804982400000,
+    "eventLink": "https://www.klikego.com/inscription/5-et-10-km-de-sarge-les-le-mans-2027/course-a-pied-running/1545699916360-22",
+    "name": "5 et 10 km de Sargé lès le Mans"
+  },
+  {
+    "place": "unknown",
     "city": "Douarnenez",
     "departementNumber": 29,
     "eventType": "unknown",
@@ -2583,7 +2596,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/running-course-a-pied/1746901406112-2",
+    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/course-a-pied-running/1746901406112-2",
     "name": "roc'han tour"
   },
   {
@@ -2609,7 +2622,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/semi-de-la-coulee-verte-2027/running-course-a-pied/1701231451239-4",
+    "eventLink": "https://www.klikego.com/inscription/semi-de-la-coulee-verte-2027/course-a-pied-running/1701231451239-4",
     "name": "Semi de la Coulée Verte"
   },
   {
@@ -2947,8 +2960,21 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/la-riberacoise-2027/running-course-a-pied/1790934307526-1",
+    "eventLink": "https://www.klikego.com/inscription/la-riberacoise-2027/course-a-pied-running/1790934307526-1",
     "name": "La Ribéracoise"
+  },
+  {
+    "place": "unknown",
+    "city": "Chavagne",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1805587200000,
+    "ending": 1805587200000,
+    "eventLink": "https://www.klikego.com/inscription/la-sillandaise-2027/course-a-pied-running/1559054907754-9",
+    "name": "La Sillandaise 2027"
   },
   {
     "place": "unknown",
@@ -3417,6 +3443,19 @@
     "ending": 1806192000000,
     "eventLink": "https://www.klikego.com/inscription/10km-de-bruz-2027/running-course-a-pied/1794948471494-1",
     "name": "10km de Bruz"
+  },
+  {
+    "place": "unknown",
+    "city": "Change",
+    "departementNumber": 72,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1806192000000,
+    "ending": 1806192000000,
+    "eventLink": "https://www.klikego.com/inscription/5-et-10-km-de-change-2027/course-a-pied-running/1545699916360-23",
+    "name": "5 et 10 km de Changé"
   },
   {
     "place": "unknown",
@@ -4910,7 +4949,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808611200000,
     "ending": 1808611200000,
-    "eventLink": "https://www.klikego.com/inscription/melec-trail-2027/running-course-a-pied/1712530634629-5",
+    "eventLink": "https://www.klikego.com/inscription/melec-trail-2027/course-a-pied-running/1712530634629-5",
     "name": "Melec trail"
   },
   {
@@ -4931,7 +4970,7 @@
     "city": "Champfremont",
     "departementNumber": 53,
     "eventType": "unknown",
-    "numberOfRaceVariants": 5,
+    "numberOfRaceVariants": 6,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1808611200000,
@@ -5820,7 +5859,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810944000000,
     "ending": 1810944000000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-fertoises-2027/running-course-a-pied/1691714599743-5",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-fertoises-2027/course-a-pied-running/1691714599743-5",
     "name": "Les Foulées Fertoises"
   },
   {
@@ -6189,6 +6228,19 @@
   },
   {
     "place": "unknown",
+    "city": "Brive la gaillarde",
+    "departementNumber": 19,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1811548800000,
+    "ending": 1811635200000,
+    "eventLink": "https://www.klikego.com/inscription/tramaca-2027/course-a-pied-running/1762205062649-2",
+    "name": "TRAMACA 2027"
+  },
+  {
+    "place": "unknown",
     "city": "Villiers sur loir",
     "departementNumber": 41,
     "eventType": "unknown",
@@ -6459,6 +6511,19 @@
     "ending": 1812240000000,
     "eventLink": "https://www.klikego.com/inscription/les-boucles-danast-2027/running-course-a-pied/1757986725758-2",
     "name": "Les Boucles d'Anast"
+  },
+  {
+    "place": "unknown",
+    "city": "Candes st martin",
+    "departementNumber": 37,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812153600000,
+    "ending": 1812240000000,
+    "eventLink": "https://www.klikego.com/inscription/raid-st-martin-2027/triathlon/1718755793997-5",
+    "name": "Raid St Martin 2027"
   },
   {
     "place": "unknown",
