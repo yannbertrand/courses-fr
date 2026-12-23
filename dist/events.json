@@ -204,7 +204,7 @@
     "registrationStatus": "unknown",
     "beginning": 1798934400000,
     "ending": 1798934400000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-des-rois-2027/running-course-a-pied/1795841033411-1",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-des-rois-2027/course-a-pied-running/1795841033411-1",
     "name": "LES FOULEES DES ROIS"
   },
   {
@@ -2128,7 +2128,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804377600000,
     "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/poy-poy-trail-2027/running-course-a-pied/1769652016970-2",
+    "eventLink": "https://www.klikego.com/inscription/poy-poy-trail-2027/course-a-pied-running/1769652016970-2",
     "name": "POY POY TRAIL"
   },
   {
@@ -2246,7 +2246,7 @@
     "beginning": 1804377600000,
     "ending": 1804377600000,
     "eventLink": "https://www.klikego.com/inscription/trail-des-gorges-de-lauvezere-2027/course-a-pied-running/1735009639165-3",
-    "name": "Trail des Gorges de l'Auvezere 2027"
+    "name": "Trail des Gorges de l'Auvézère 2027"
   },
   {
     "place": "unknown",
@@ -2455,6 +2455,19 @@
     "ending": 1804982400000,
     "eventLink": "https://www.klikego.com/inscription/5-et-10-km-de-sarge-les-le-mans-2027/running-course-a-pied/1545699916360-22",
     "name": "5 et 10 km de Sargé lès le Mans"
+  },
+  {
+    "place": "unknown",
+    "city": "Courcon",
+    "departementNumber": 17,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1804982400000,
+    "ending": 1804982400000,
+    "eventLink": "https://www.klikego.com/inscription/coursson-nature-2027/course-a-pied-running/1731707632230-3",
+    "name": "COURS'SON NATURE"
   },
   {
     "place": "unknown",
@@ -2674,7 +2687,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-la-rochelle-2027/running-course-a-pied/1419371741424-32",
+    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-la-rochelle-2027/course-a-pied-running/1419371741424-32",
     "name": "Semi-marathon de La Rochelle"
   },
   {
@@ -2767,6 +2780,19 @@
     "ending": 1805500800000,
     "eventLink": "https://www.klikego.com/inscription/course-nature-du-valais-4eme-edition-2027/running-course-a-pied/1687207399659-4",
     "name": "Course Nature du Valais 4ème édition"
+  },
+  {
+    "place": "unknown",
+    "city": "MONTREVERD",
+    "departementNumber": 85,
+    "eventType": "running",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3281",
+    "registrationStatus": "not_open_yet",
+    "beginning": 1805500800000,
+    "ending": 1805500800000,
+    "name": "LA COURSE DU BRIGAND",
+    "eventLink": "https://www.espace-competition.com/index.php?module=inscription&comp=3281"
   },
   {
     "place": "unknown",
@@ -3051,7 +3077,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/les-35emes-foulees-de-bussiere-poitevine-2027/running-course-a-pied/1636670109933-5",
+    "eventLink": "https://www.klikego.com/inscription/les-35emes-foulees-de-bussiere-poitevine-2027/course-a-pied-running/1636670109933-5",
     "name": "Les 35èmes foulées de Bussière-Poitevine 2027"
   },
   {
@@ -3090,7 +3116,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-de-lespace-2027/running-course-a-pied/1787878066543-2",
+    "eventLink": "https://www.klikego.com/inscription/marathon-de-lespace-2027/course-a-pied-running/1787878066543-2",
     "name": "Marathon de l'Espace 2027"
   },
   {
@@ -3376,7 +3402,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806105600000,
     "ending": 1806105600000,
-    "eventLink": "https://www.klikego.com/inscription/le-trail-du-val-et-greves-2027/running-course-a-pied/1794523690259-1",
+    "eventLink": "https://www.klikego.com/inscription/le-trail-du-val-et-greves-2027/course-a-pied-running/1794523690259-1",
     "name": "Le Trail du Val et Grèves"
   },
   {
@@ -3680,19 +3706,6 @@
   },
   {
     "place": "unknown",
-    "city": "Plourin les morlaix",
-    "departementNumber": 29,
-    "eventType": "unknown",
-    "numberOfRaceVariants": 2,
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1806278400000,
-    "ending": 1806278400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-velery-2027/running-course-a-pied/1791261534266-2",
-    "name": "Trail du Véléry"
-  },
-  {
-    "place": "unknown",
     "city": "Berric",
     "departementNumber": 56,
     "eventType": "unknown",
@@ -3989,6 +4002,19 @@
     "ending": 1806796800000,
     "eventLink": "https://www.klikego.com/inscription/foulee-imperiale-de-fontainebleau-2027/running-course-a-pied/1540956355207-7",
     "name": "Foulée impériale de Fontainebleau 2027"
+  },
+  {
+    "place": "Stade Gaston Bernier - Avenue Laffon de Ladebat",
+    "city": "Chalonnes-sur-Loire",
+    "departementNumber": 49,
+    "eventType": "course_a_pied",
+    "numberOfRaceVariants": "unknown",
+    "registrationLink": "",
+    "registrationStatus": "open",
+    "beginning": 1806796800000,
+    "ending": 1806796800000,
+    "name": "KAL ONNA TRAIL",
+    "eventLink": "https://www.timepulse.fr/evenements/voir/3580/kal-onna-trail-chalonnes-sur-loire"
   },
   {
     "place": "unknown",
@@ -4473,6 +4499,19 @@
   },
   {
     "place": "unknown",
+    "city": "St ovin",
+    "departementNumber": 50,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 8,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1807401600000,
+    "ending": 1807401600000,
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-nature-de-saint-ovin-2027/running-course-a-pied-marche-nordique/1734667218690-3",
+    "name": "Les Foulées Nature de Saint-Ovin"
+  },
+  {
+    "place": "unknown",
     "city": "St pantaleon de larche",
     "departementNumber": 19,
     "eventType": "unknown",
@@ -4892,12 +4931,12 @@
     "city": "St quentin sur le homme",
     "departementNumber": 50,
     "eventType": "unknown",
-    "numberOfRaceVariants": "unknown",
+    "numberOfRaceVariants": 5,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1808524800000,
     "ending": 1808524800000,
-    "eventLink": "https://www.klikego.com/inscription/trail-du-lait-bouilli-2027/running-course-a-pied/1795768150877-1",
+    "eventLink": "https://www.klikego.com/inscription/trail-du-lait-bouilli-2027/running-course-a-pied/1761728246921-3",
     "name": "Trail du Lait Bouilli"
   },
   {
@@ -4941,6 +4980,19 @@
   },
   {
     "place": "unknown",
+    "city": "La chapelle st aubin",
+    "departementNumber": 72,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808611200000,
+    "ending": 1808611200000,
+    "eventLink": "https://www.klikego.com/inscription/5-10-km-intersport-2027/course-a-pied-running/1740068266952-3",
+    "name": "5-10 km Intersport"
+  },
+  {
+    "place": "unknown",
     "city": "Montfermeil",
     "departementNumber": 93,
     "eventType": "unknown",
@@ -4951,6 +5003,19 @@
     "ending": 1808611200000,
     "eventLink": "https://www.klikego.com/inscription/course-contre-le-cancer-2027/running-course-a-pied/1650505295862-5",
     "name": "Course contre le cancer 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Aigrefeuille sur maine",
+    "departementNumber": 44,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1808611200000,
+    "ending": 1808611200000,
+    "eventLink": "https://www.klikego.com/inscription/course-nature-globulo-2027/course-a-pied-running/1647918800110-4",
+    "name": "COURSE NATURE GLOBULO"
   },
   {
     "place": "unknown",
@@ -5768,7 +5833,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810339200000,
     "ending": 1810425600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-guerledan-2027/running-course-a-pied/1701485071110-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-guerledan-2027/course-a-pied-running/1701485071110-4",
     "name": "Trail de Guerledan"
   },
   {
