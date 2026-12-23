@@ -100,7 +100,7 @@
     "registrationStatus": "unknown",
     "beginning": 1798329600000,
     "ending": 1798329600000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-de-naussannes-2026/course-a-pied-running/1637703991916-7",
+    "eventLink": "https://www.klikego.com/inscription/corrida-de-naussannes-2026/running-course-a-pied/1637703991916-7",
     "name": "Corrida de Naussannes 2026"
   },
   {
@@ -516,7 +516,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800144000000,
     "ending": 1800144000000,
-    "eventLink": "https://www.klikego.com/inscription/finale-departementale-de-cross-country-80-2027/course-a-pied-running/1764654359613-3",
+    "eventLink": "https://www.klikego.com/inscription/finale-departementale-de-cross-country-80-2027/running-course-a-pied/1764654359613-3",
     "name": "FINALE DEPARTEMENTALE DE CROSS COUNTRY 80"
   },
   {
@@ -1036,7 +1036,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801872000000,
     "ending": 1801958400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-glazig-2027/course-a-pied-running/1352933103191-17",
+    "eventLink": "https://www.klikego.com/inscription/trail-glazig-2027/running-course-a-pied/1352933103191-17",
     "name": "Trail GLAZIG"
   },
   {
@@ -1062,7 +1062,7 @@
     "registrationStatus": "unknown",
     "beginning": 1801958400000,
     "ending": 1801958400000,
-    "eventLink": "https://www.klikego.com/inscription/19eme-trail-de-trevarez-2027/course-a-pied-running/1511225561595-9",
+    "eventLink": "https://www.klikego.com/inscription/19eme-trail-de-trevarez-2027/running-course-a-pied/1511225561595-9",
     "name": "19ème Trail de Trévarez"
   },
   {
@@ -1652,6 +1652,19 @@
   },
   {
     "place": "unknown",
+    "city": "Pontivy",
+    "departementNumber": 56,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 3,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1803168000000,
+    "ending": 1803168000000,
+    "eventLink": "https://www.klikego.com/inscription/pondi-urban-trail-2027/course-a-pied-running/1378717780457-26",
+    "name": "PONDI URBAN TRAIL"
+  },
+  {
+    "place": "unknown",
     "city": "St paul le froid",
     "departementNumber": 48,
     "eventType": "unknown",
@@ -1738,7 +1751,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803686400000,
     "ending": 1803686400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-rostrenen-2027/running-course-a-pied/1764982477891-2",
+    "eventLink": "https://www.klikego.com/inscription/trail-rostrenen-2027/course-a-pied-running/1764982477891-2",
     "name": "Trail ROSTRENEN"
   },
   {
@@ -2115,7 +2128,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804377600000,
     "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/poy-poy-trail-2027/course-a-pied-running/1769652016970-2",
+    "eventLink": "https://www.klikego.com/inscription/poy-poy-trail-2027/running-course-a-pied/1769652016970-2",
     "name": "POY POY TRAIL"
   },
   {
@@ -2232,7 +2245,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804377600000,
     "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-gorges-de-lauvezere-2027/running-course-a-pied/1735009639165-3",
+    "eventLink": "https://www.klikego.com/inscription/trail-des-gorges-de-lauvezere-2027/course-a-pied-running/1735009639165-3",
     "name": "Trail des Gorges de l'Auvezere 2027"
   },
   {
@@ -2440,7 +2453,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/5-et-10-km-de-sarge-les-le-mans-2027/course-a-pied-running/1545699916360-22",
+    "eventLink": "https://www.klikego.com/inscription/5-et-10-km-de-sarge-les-le-mans-2027/running-course-a-pied/1545699916360-22",
     "name": "5 et 10 km de Sargé lès le Mans"
   },
   {
@@ -2596,7 +2609,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pays-sostranien-2027/course-a-pied-running/1772665343668-3",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-pays-sostranien-2027/running-course-a-pied/1772665343668-3",
     "name": "Les Foulées du Pays Sostranien"
   },
   {
@@ -2622,7 +2635,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/running-course-a-pied/1746901406112-2",
+    "eventLink": "https://www.klikego.com/inscription/rochan-tour-2027/course-a-pied-running/1746901406112-2",
     "name": "roc'han tour"
   },
   {
@@ -2661,7 +2674,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-la-rochelle-2027/course-a-pied-running/1419371741424-32",
+    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-la-rochelle-2027/running-course-a-pied/1419371741424-32",
     "name": "Semi-marathon de La Rochelle"
   },
   {
@@ -2947,7 +2960,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/course-a-pied-running/1699681901237-4",
+    "eventLink": "https://www.klikego.com/inscription/ekiden-de-touraine-2027/running-course-a-pied/1699681901237-4",
     "name": "Ekiden de Touraine 2027"
   },
   {
@@ -2960,7 +2973,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/foulees-de-plougoumelen-2027/running-course-a-pied/1482820615086-10",
+    "eventLink": "https://www.klikego.com/inscription/foulees-de-plougoumelen-2027/course-a-pied-running/1482820615086-10",
     "name": "Foulées de Plougoumelen"
   },
   {
@@ -2999,7 +3012,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/la-sillandaise-2027/course-a-pied-running/1559054907754-9",
+    "eventLink": "https://www.klikego.com/inscription/la-sillandaise-2027/running-course-a-pied/1559054907754-9",
     "name": "La Sillandaise 2027"
   },
   {
@@ -3836,6 +3849,19 @@
   },
   {
     "place": "unknown",
+    "city": "Pipriac",
+    "departementNumber": 35,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1806710400000,
+    "ending": 1806796800000,
+    "eventLink": "https://www.klikego.com/inscription/la-perdrilaise-2027/course-a-pied-running/1761343389544-3",
+    "name": "LA PERDRILAISE 2027"
+  },
+  {
+    "place": "unknown",
     "city": "Les sables d olonne",
     "departementNumber": 85,
     "eventType": "unknown",
@@ -4034,7 +4060,7 @@
     "city": "Trevou treguignec",
     "departementNumber": 22,
     "eventType": "unknown",
-    "numberOfRaceVariants": 4,
+    "numberOfRaceVariants": 5,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
@@ -4286,7 +4312,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807315200000,
     "ending": 1807315200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-ecureuils-de-kergrist-2027/running-course-a-pied/1729587843870-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-des-ecureuils-de-kergrist-2027/course-a-pied-running/1729587843870-4",
     "name": "TRAIL DES ECUREUILS DE KERGRIST"
   },
   {
@@ -4364,7 +4390,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807401600000,
     "ending": 1807401600000,
-    "eventLink": "https://www.klikego.com/inscription/courses-nature-entre-lande-et-ocean-2027/course-a-pied-running/1703736633709-4",
+    "eventLink": "https://www.klikego.com/inscription/courses-nature-entre-lande-et-ocean-2027/running-course-a-pied/1703736633709-4",
     "name": "Courses nature - Entre Lande et Océan"
   },
   {
@@ -4390,7 +4416,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807401600000,
     "ending": 1807401600000,
-    "eventLink": "https://www.klikego.com/inscription/kelan-trail-2027/course-a-pied-running/1767595544661-3",
+    "eventLink": "https://www.klikego.com/inscription/kelan-trail-2027/running-course-a-pied/1767595544661-3",
     "name": "Kelan Trail 2027"
   },
   {
@@ -4715,7 +4741,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808006400000,
     "ending": 1808006400000,
-    "eventLink": "https://www.klikego.com/inscription/la-cornacopia-2027/course-a-pied-running/1676924995468-3",
+    "eventLink": "https://www.klikego.com/inscription/la-cornacopia-2027/running-course-a-pied/1676924995468-3",
     "name": "La Cornacopia 2027"
   },
   {
@@ -4975,7 +5001,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808611200000,
     "ending": 1808611200000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-dacigne-acigne-au-feminin-2027/course-a-pied-running/1356384566470-13",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-dacigne-acigne-au-feminin-2027/running-course-a-pied/1356384566470-13",
     "name": "Les foulées d'Acigné - Acigné au féminin"
   },
   {
@@ -5040,7 +5066,7 @@
     "registrationStatus": "unknown",
     "beginning": 1808611200000,
     "ending": 1808611200000,
-    "eventLink": "https://www.klikego.com/inscription/sainte-anne-en-duo-2027/course-a-pied-running/1794626730370-1",
+    "eventLink": "https://www.klikego.com/inscription/sainte-anne-en-duo-2027/running-course-a-pied/1794626730370-1",
     "name": "SAINTE ANNE EN DUO"
   },
   {
@@ -5105,8 +5131,8 @@
     "registrationStatus": "unknown",
     "beginning": 1808611200000,
     "ending": 1808611200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-plouguin-8eme-edition-2027/running-course-a-pied/1481329263531-10",
-    "name": "Trail de Plouguin - 8ème édition"
+    "eventLink": "https://www.klikego.com/inscription/trail-de-plouguin-9eme-edition-2027/course-a-pied-running/1481329263531-10",
+    "name": "Trail de Plouguin - 9ème édition"
   },
   {
     "place": "unknown",
@@ -5222,7 +5248,7 @@
     "registrationStatus": "unknown",
     "beginning": 1809129600000,
     "ending": 1809129600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-bruyeres-par-les-pompiers-de-periers-2027/course-a-pied-running/1796766564618-1",
+    "eventLink": "https://www.klikego.com/inscription/trail-des-bruyeres-par-les-pompiers-de-periers-2027/running-course-a-pied/1796766564618-1",
     "name": "Trail des Bruyères par les pompiers de Périers"
   },
   {
@@ -5508,7 +5534,7 @@
     "registrationStatus": "unknown",
     "beginning": 1809734400000,
     "ending": 1809734400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-ladn-2027/course-a-pied-running/1484021834759-11",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-ladn-2027/running-course-a-pied/1484021834759-11",
     "name": "TRAIL de l'ADN 2027"
   },
   {
@@ -5638,7 +5664,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810339200000,
     "ending": 1810339200000,
-    "eventLink": "https://www.klikego.com/inscription/course-des-2-plages-2027/course-a-pied-running/1620462461483-5",
+    "eventLink": "https://www.klikego.com/inscription/course-des-2-plages-2027/running-course-a-pied/1620462461483-5",
     "name": "Course des 2 plages"
   },
   {
@@ -5768,7 +5794,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810425600000,
     "ending": 1810425600000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-des-ardoises--laniscat-2027/running-course-a-pied/1796245638247-1",
+    "eventLink": "https://www.klikego.com/inscription/corrida-des-ardoises--laniscat-2027/course-a-pied-running/1796245638247-1",
     "name": "CORRIDA DES ARDOISES  LANISCAT"
   },
   {
@@ -5963,7 +5989,7 @@
     "registrationStatus": "unknown",
     "beginning": 1810944000000,
     "ending": 1810944000000,
-    "eventLink": "https://www.klikego.com/inscription/les-foulees-fertoises-2027/course-a-pied-running/1691714599743-5",
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-fertoises-2027/running-course-a-pied/1691714599743-5",
     "name": "Les Foulées Fertoises"
   },
   {
@@ -6132,7 +6158,7 @@
     "registrationStatus": "unknown",
     "beginning": 1811030400000,
     "ending": 1811030400000,
-    "eventLink": "https://www.klikego.com/inscription/rando--trail-des-talus-2027/course-a-pied-running/1795559862227-1",
+    "eventLink": "https://www.klikego.com/inscription/rando--trail-des-talus-2027/running-course-a-pied/1795559862227-1",
     "name": "RANDO / TRAIL DES TALUS"
   },
   {
@@ -6199,6 +6225,19 @@
     "ending": 1811030400000,
     "name": "Triathlon La Roche-sur-Yon",
     "eventLink": "https://www.timepulse.fr/evenements/voir/3573/triathlon-la-roche-sur-yon-la-roche-sur-yon"
+  },
+  {
+    "place": "unknown",
+    "city": "Frehel",
+    "departementNumber": 22,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 2,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1811030400000,
+    "ending": 1811030400000,
+    "eventLink": "https://www.klikego.com/inscription/triathlon-sables-et-cap-2027/triathlon/1545848386427-26",
+    "name": "Triathlon Sables et CAP"
   },
   {
     "place": "unknown",
@@ -6288,7 +6327,7 @@
     "registrationStatus": "unknown",
     "beginning": 1811548800000,
     "ending": 1811548800000,
-    "eventLink": "https://www.klikego.com/inscription/mfrkilimandjaro2028-2027/course-a-pied-running/1769736103754-2",
+    "eventLink": "https://www.klikego.com/inscription/mfrkilimandjaro2028-2027/running-course-a-pied/1769736103754-2",
     "name": "mfr.kilimandjaro.2028"
   },
   {
@@ -6353,7 +6392,7 @@
     "registrationStatus": "unknown",
     "beginning": 1811548800000,
     "ending": 1811635200000,
-    "eventLink": "https://www.klikego.com/inscription/tramaca-2027/course-a-pied-running/1762205062649-2",
+    "eventLink": "https://www.klikego.com/inscription/tramaca-2027/running-course-a-pied/1762205062649-2",
     "name": "TRAMACA 2027"
   },
   {
@@ -6618,6 +6657,19 @@
   },
   {
     "place": "unknown",
+    "city": "Plourin les morlaix",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812153600000,
+    "ending": 1812240000000,
+    "eventLink": "https://www.klikego.com/inscription/lultra-dokapoum-2027/course-a-pied-running/1796206002196-1",
+    "name": "L'Ultra d'Okapoum"
+  },
+  {
+    "place": "unknown",
     "city": "Campel",
     "departementNumber": 35,
     "eventType": "unknown",
@@ -6821,7 +6873,7 @@
     "registrationStatus": "unknown",
     "beginning": 1812758400000,
     "ending": 1812758400000,
-    "eventLink": "https://www.klikego.com/inscription/grosse-gourmande-de-groix-2027/running-course-a-pied/1744402808515-4",
+    "eventLink": "https://www.klikego.com/inscription/grosse-gourmande-de-groix-2027/course-a-pied-running/1744402808515-4",
     "name": "Grosse Gourmande de Groix 2027"
   },
   {
@@ -6847,7 +6899,7 @@
     "registrationStatus": "unknown",
     "beginning": 1812758400000,
     "ending": 1812758400000,
-    "eventLink": "https://www.klikego.com/inscription/les-amoureux-de-trezien-2027/running-course-a-pied/1486451331024-11",
+    "eventLink": "https://www.klikego.com/inscription/les-amoureux-de-trezien-2027/course-a-pied-running/1486451331024-11",
     "name": "Les Amoureux de Trézien"
   },
   {
@@ -6860,7 +6912,7 @@
     "registrationStatus": "unknown",
     "beginning": 1812758400000,
     "ending": 1812844800000,
-    "eventLink": "https://www.klikego.com/inscription/la-trace-sans-fin-de-la-sarre-56-2027/course-a-pied-running/1485062856121-13",
+    "eventLink": "https://www.klikego.com/inscription/la-trace-sans-fin-de-la-sarre-56-2027/running-course-a-pied/1485062856121-13",
     "name": "La Trace Sans Fin de la Sarre (56)"
   },
   {
@@ -6940,6 +6992,19 @@
     "ending": 1813363200000,
     "name": "24ème Raid VTT des Monts d'Ardèche",
     "eventLink": "https://www.timepulse.fr/calendrier/voir/3637/24eme-raid-vtt-des-monts-d-ardeche-le-cheylard"
+  },
+  {
+    "place": "unknown",
+    "city": "Redene",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1813363200000,
+    "ending": 1813363200000,
+    "eventLink": "https://www.klikego.com/inscription/estiv-relais-de-4h-2027/course-a-pied-running/1735800424555-3",
+    "name": "Estiv' Relais de 4H"
   },
   {
     "place": "unknown",
