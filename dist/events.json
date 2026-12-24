@@ -27,6 +27,19 @@
   },
   {
     "place": "unknown",
+    "city": "Saint denis",
+    "departementNumber": 97,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1798070400000,
+    "ending": 1800662400000,
+    "eventLink": "https://www.klikego.com/inscription/course-dorientation-du-colorado-2026/course-a-pied-running/1783625839314-3",
+    "name": "Course d'orientation du Colorado"
+  },
+  {
+    "place": "unknown",
     "city": "Sable sur sarthe",
     "departementNumber": 72,
     "eventType": "unknown",
@@ -1348,7 +1361,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802563200000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/10kmper-2027/running-course-a-pied/jceb_1377094791298-14",
+    "eventLink": "https://www.klikego.com/inscription/10kmper-2027/course-a-pied-running/jceb_1377094791298-14",
     "name": "10Kmper"
   },
   {
@@ -1452,7 +1465,7 @@
     "registrationStatus": "unknown",
     "beginning": 1802563200000,
     "ending": 1802563200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-cote-sauvage-14-fevrier-2027/running-course-a-pied/1507376567885-10",
+    "eventLink": "https://www.klikego.com/inscription/trail-cote-sauvage-14-fevrier-2027/course-a-pied-running/1507376567885-10",
     "name": "Trail Côte Sauvage 14 février 2027"
   },
   {
@@ -3038,7 +3051,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/la-riberacoise-2027/running-course-a-pied/1790934307526-1",
+    "eventLink": "https://www.klikego.com/inscription/la-riberacoise-2027/course-a-pied-running/1790934307526-1",
     "name": "La Ribéracoise"
   },
   {
@@ -3207,7 +3220,7 @@
     "registrationStatus": "unknown",
     "beginning": 1805587200000,
     "ending": 1805587200000,
-    "eventLink": "https://www.klikego.com/inscription/semi-marathon-boucle-de-seine-2027/running-course-a-pied/1790283994662-1",
+    "eventLink": "https://www.klikego.com/inscription/semi-marathon-boucle-de-seine-2027/course-a-pied-running/1790283994662-1",
     "name": "Semi Marathon Boucle de Seine"
   },
   {
@@ -4650,7 +4663,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807401600000,
     "ending": 1807401600000,
-    "eventLink": "https://www.klikego.com/inscription/venez-decrocher-la-dune-2027/running-course-a-pied/1796695660924-1",
+    "eventLink": "https://www.klikego.com/inscription/venez-decrocher-la-dune-2027/course-a-pied-running/1796695660924-1",
     "name": "Venez Décrocher la Dune"
   },
   {
@@ -4663,7 +4676,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807833600000,
     "ending": 1807833600000,
-    "eventLink": "https://www.klikego.com/inscription/les-boucles-de-lanvollon-2027/running-course-a-pied/1794281014999-1",
+    "eventLink": "https://www.klikego.com/inscription/les-boucles-de-lanvollon-2027/course-a-pied-running/1794281014999-1",
     "name": "Les boucles de lanvollon"
   },
   {
@@ -7746,6 +7759,19 @@
     "ending": 1821916800000,
     "eventLink": "https://www.klikego.com/inscription/virade-grandchamp-2027/running-course-a-pied-marche-nordique/1788677101709-1",
     "name": "Virade Grandchamp 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Plouescat",
+    "departementNumber": 29,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1822348800000,
+    "ending": 1822521600000,
+    "eventLink": "https://www.klikego.com/inscription/stage-trail-de-la-baie-du-kernic-2027/course-a-pied-running/1764711585109-4",
+    "name": "Stage trail de la baie du Kernic"
   },
   {
     "place": "unknown",
