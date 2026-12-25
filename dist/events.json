@@ -27,19 +27,6 @@
   },
   {
     "place": "unknown",
-    "city": "Saint denis",
-    "departementNumber": 97,
-    "eventType": "unknown",
-    "numberOfRaceVariants": 1,
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1798070400000,
-    "ending": 1800662400000,
-    "eventLink": "https://www.klikego.com/inscription/course-dorientation-du-colorado-2026/course-a-pied-running/1783625839314-3",
-    "name": "Course d'orientation du Colorado"
-  },
-  {
-    "place": "unknown",
     "city": "Sable sur sarthe",
     "departementNumber": 72,
     "eventType": "unknown",
@@ -726,6 +713,19 @@
     "ending": 1800662400000,
     "eventLink": "https://www.klikego.com/inscription/urban-trail-la-rochelle-2027/running-course-a-pied/1744329685968-2",
     "name": "Urban Trail La Rochelle"
+  },
+  {
+    "place": "unknown",
+    "city": "Saint denis",
+    "departementNumber": 97,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 1,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1800748800000,
+    "ending": 1800748800000,
+    "eventLink": "https://www.klikego.com/inscription/course-dorientation-du-colorado-2027/course-a-pied-running/1783625839314-3",
+    "name": "Course d'orientation du Colorado"
   },
   {
     "place": "unknown",
@@ -1530,7 +1530,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803081600000,
     "ending": 1803081600000,
-    "eventLink": "https://www.klikego.com/inscription/albatrail--11eme-edition-2027/running-course-a-pied/1445993762707-13",
+    "eventLink": "https://www.klikego.com/inscription/albatrail--11eme-edition-2027/course-a-pied-running/1445993762707-13",
     "name": "AlbaTrail  - 11ème édition"
   },
   {
@@ -4650,7 +4650,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807401600000,
     "ending": 1807401600000,
-    "eventLink": "https://www.klikego.com/inscription/urban-trail-des-faluns-2027/running-course-a-pied/1792459289903-1",
+    "eventLink": "https://www.klikego.com/inscription/urban-trail-des-faluns-2027/course-a-pied-running/1792459289903-1",
     "name": "Urban Trail Des Faluns"
   },
   {
