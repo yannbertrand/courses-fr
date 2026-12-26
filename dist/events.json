@@ -121,7 +121,7 @@
     "city": "Polminhac",
     "departementNumber": 15,
     "eventType": "unknown",
-    "numberOfRaceVariants": 2,
+    "numberOfRaceVariants": 3,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1798329600000,
@@ -2479,7 +2479,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/5-et-10-km-de-sarge-les-le-mans-2027/running-course-a-pied/1545699916360-22",
+    "eventLink": "https://www.klikego.com/inscription/5-et-10-km-de-sarge-les-le-mans-2027/course-a-pied-running/1545699916360-22",
     "name": "5 et 10 km de Sargé lès le Mans"
   },
   {
@@ -6706,6 +6706,19 @@
     "ending": 1812153600000,
     "eventLink": "https://www.klikego.com/inscription/le-marsitrail-2027/running-course-a-pied-marche-nordique/1764187860820-2",
     "name": "Le MarsiTrail 2027"
+  },
+  {
+    "place": "unknown",
+    "city": "Ste anne sur brivet",
+    "departementNumber": 44,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 7,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1812153600000,
+    "ending": 1812153600000,
+    "eventLink": "https://www.klikego.com/inscription/les-foulees-du-coeur-2027/course-a-pied-running/1767824987776-2",
+    "name": "Les Foulées du Coeur"
   },
   {
     "place": "unknown",
