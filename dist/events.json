@@ -48,7 +48,7 @@
     "registrationStatus": "unknown",
     "beginning": 1798588800000,
     "ending": 1798588800000,
-    "eventLink": "https://www.klikego.com/inscription/la-corrida-des-etoiles-2026/running-course-a-pied/1761079181557-3",
+    "eventLink": "https://www.klikego.com/inscription/la-corrida-des-etoiles-2026/course-a-pied-running/1761079181557-3",
     "name": "La corrida des étoiles 2026"
   },
   {
@@ -542,7 +542,7 @@
     "registrationStatus": "unknown",
     "beginning": 1800662400000,
     "ending": 1800662400000,
-    "eventLink": "https://www.klikego.com/inscription/lhivernale-de-la-grande-champagne-2027/running-course-a-pied/1666821547546-8",
+    "eventLink": "https://www.klikego.com/inscription/lhivernale-de-la-grande-champagne-2027/course-a-pied-running/1666821547546-8",
     "name": "L'HIVERNALE DE LA GRANDE CHAMPAGNE 2027"
   },
   {
@@ -1608,7 +1608,7 @@
     "registrationStatus": "unknown",
     "beginning": 1803168000000,
     "ending": 1803168000000,
-    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-remire-montjoly-2027/running-course-a-pied/1643874087837-13",
+    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-remire-montjoly-2027/course-a-pied-running/1643874087837-13",
     "name": "SEMI-MARATHON DE REMIRE-MONTJOLY"
   },
   {
@@ -3020,7 +3020,7 @@
     "city": "EN SOUTIEN A GABRIELLE",
     "departementNumber": 85,
     "eventType": "running",
-    "numberOfRaceVariants": 6,
+    "numberOfRaceVariants": 7,
     "registrationLink": "https://www.lavenansaltaise.fr/",
     "registrationStatus": "open",
     "beginning": 1805587200000,
@@ -3870,7 +3870,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/agglomeree-2027/running-course-a-pied/1669340202895-4",
+    "eventLink": "https://www.klikego.com/inscription/agglomeree-2027/course-a-pied-running/1669340202895-4",
     "name": "AGGLOMEREE 2027"
   },
   {
@@ -4065,7 +4065,7 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-dalbi-2027-47eme-edition/running-course-a-pied/1337120465909-40",
+    "eventLink": "https://www.klikego.com/inscription/marathon-dalbi-2027-47eme-edition/course-a-pied-running/1337120465909-40",
     "name": "Marathon d'Albi 2027 - 47ème édition"
   },
   {
@@ -4117,8 +4117,8 @@
     "registrationStatus": "unknown",
     "beginning": 1806796800000,
     "ending": 1806796800000,
-    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-liffre-2027/running-course-a-pied/1263952555507-22",
-    "name": "Semi-marathon de Liffré"
+    "eventLink": "https://www.klikego.com/inscription/semi-marathon-de-liffre-championnat-de-bretagne-2027/course-a-pied-running/1263952555507-22",
+    "name": "Semi-marathon de Liffré - Championnat de Bretagne"
   },
   {
     "place": "unknown",
@@ -6184,7 +6184,7 @@
     "registrationStatus": "unknown",
     "beginning": 1811030400000,
     "ending": 1811030400000,
-    "eventLink": "https://www.klikego.com/inscription/festi-trail-2027/running-course-a-pied/1731011767451-3",
+    "eventLink": "https://www.klikego.com/inscription/festi-trail-2027/course-a-pied-running/1731011767451-3",
     "name": "Festi Trail 2027"
   },
   {
@@ -7978,7 +7978,7 @@
     "registrationStatus": "unknown",
     "beginning": 1826064000000,
     "ending": 1826150400000,
-    "eventLink": "https://www.klikego.com/inscription/marathon-international-in-deauville-2027/running-course-a-pied/1544740583497-11",
+    "eventLink": "https://www.klikego.com/inscription/marathon-international-in-deauville-2027/course-a-pied-running/1544740583497-11",
     "name": "Marathon International in Deauville"
   },
   {
