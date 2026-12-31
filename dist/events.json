@@ -27,32 +27,6 @@
   },
   {
     "place": "unknown",
-    "city": "Dinan",
-    "departementNumber": 22,
-    "eventType": "unknown",
-    "numberOfRaceVariants": 1,
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1798588800000,
-    "ending": 1798588800000,
-    "eventLink": "https://www.klikego.com/inscription/corrida-dinannaise-2026/running-course-a-pied/1399449568138-22",
-    "name": "CORRIDA DINANNAISE"
-  },
-  {
-    "place": "unknown",
-    "city": "Rochechouart",
-    "departementNumber": 87,
-    "eventType": "unknown",
-    "numberOfRaceVariants": 2,
-    "registrationLink": "",
-    "registrationStatus": "unknown",
-    "beginning": 1798588800000,
-    "ending": 1798588800000,
-    "eventLink": "https://www.klikego.com/inscription/la-corrida-des-etoiles-2026/course-a-pied-running/1761079181557-3",
-    "name": "La corrida des étoiles 2026"
-  },
-  {
-    "place": "unknown",
     "city": "Plaintel",
     "departementNumber": 22,
     "eventType": "unknown",
@@ -2258,7 +2232,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804377600000,
     "ending": 1804377600000,
-    "eventLink": "https://www.klikego.com/inscription/trail-les-foulees-chapelaises-2027/running-course-a-pied/1677015040086-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-les-foulees-chapelaises-2027/course-a-pied-running/1677015040086-4",
     "name": "Trail les Foulées Chapelaises 2027"
   },
   {
@@ -4364,7 +4338,7 @@
     "registrationStatus": "unknown",
     "beginning": 1807315200000,
     "ending": 1807315200000,
-    "eventLink": "https://www.klikego.com/inscription/trail-des-ecureuils-de-kergrist-2027/running-course-a-pied/1729587843870-4",
+    "eventLink": "https://www.klikego.com/inscription/trail-des-ecureuils-de-kergrist-2027/course-a-pied-running/1729587843870-4",
     "name": "TRAIL DES ECUREUILS DE KERGRIST"
   },
   {
