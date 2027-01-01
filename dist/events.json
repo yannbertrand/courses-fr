@@ -1525,7 +1525,7 @@
     "city": "St paul le froid",
     "departementNumber": 48,
     "eventType": "unknown",
-    "numberOfRaceVariants": 2,
+    "numberOfRaceVariants": 5,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1803168000000,
@@ -2401,7 +2401,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/la-moussterlinoise-2027/running-course-a-pied/1700974888300-4",
+    "eventLink": "https://www.klikego.com/inscription/la-moussterlinoise-2027/course-a-pied-running/1700974888300-4",
     "name": "La moussterlinoise 2027"
   },
   {
@@ -2505,7 +2505,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/rochan-tour-course-et-marche-2027/running-course-a-pied/1746901406112-2",
+    "eventLink": "https://www.klikego.com/inscription/rochan-tour-course-et-marche-2027/course-a-pied-running/1746901406112-2",
     "name": "roc'han tour course et marche"
   },
   {
@@ -2583,7 +2583,7 @@
     "registrationStatus": "unknown",
     "beginning": 1804982400000,
     "ending": 1804982400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-vilin-2027/running-course-a-pied/1754366465353-2",
+    "eventLink": "https://www.klikego.com/inscription/trail-vilin-2027/course-a-pied-running/1754366465353-2",
     "name": "TRAIL VILIN"
   },
   {
@@ -5084,6 +5084,19 @@
   },
   {
     "place": "unknown",
+    "city": "La rochelle",
+    "departementNumber": 17,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 5,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1809129600000,
+    "ending": 1809129600000,
+    "eventLink": "https://www.klikego.com/inscription/trail-du-canal-du-1er-mai-2027/course-a-pied-running/1385535431146-14",
+    "name": "TRAIL DU CANAL DU 1er Mai 2027"
+  },
+  {
+    "place": "unknown",
     "city": "Voutezac",
     "departementNumber": 19,
     "eventType": "unknown",
@@ -7577,6 +7590,19 @@
     "ending": 1821312000000,
     "eventLink": "https://www.klikego.com/inscription/trail-des-fermes-2027/running-course-a-pied/1769590333622-2",
     "name": "Trail des fermes"
+  },
+  {
+    "place": "unknown",
+    "city": "Montbron",
+    "departementNumber": 16,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 6,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1821312000000,
+    "ending": 1821312000000,
+    "eventLink": "https://www.klikego.com/inscription/trail-des-gorges-du-chambon-et-du-montbronnais-2027/course-a-pied-running/1703999493595-7",
+    "name": "TRAIL DES GORGES DU CHAMBON ET DU MONTBRONNAIS 2027"
   },
   {
     "place": "unknown",
