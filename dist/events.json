@@ -1054,6 +1054,19 @@
   },
   {
     "place": "unknown",
+    "city": "St antheme",
+    "departementNumber": 63,
+    "eventType": "unknown",
+    "numberOfRaceVariants": 4,
+    "registrationLink": "",
+    "registrationStatus": "unknown",
+    "beginning": 1801958400000,
+    "ending": 1801958400000,
+    "eventLink": "https://www.klikego.com/inscription/marathon-du-forez-de-ski-nordique-2027/ski-running/1356495659525-15",
+    "name": "Marathon du Forez de Ski Nordique 2027"
+  },
+  {
+    "place": "unknown",
     "city": "Amiens",
     "departementNumber": 80,
     "eventType": "unknown",
@@ -5412,12 +5425,12 @@
     "city": "Mezieres sur couesnon",
     "departementNumber": 35,
     "eventType": "unknown",
-    "numberOfRaceVariants": 6,
+    "numberOfRaceVariants": 7,
     "registrationLink": "",
     "registrationStatus": "unknown",
     "beginning": 1809734400000,
     "ending": 1809734400000,
-    "eventLink": "https://www.klikego.com/inscription/trail-de-la-vallee-du-couesnon-2027/running-course-a-pied/1472022993106-19",
+    "eventLink": "https://www.klikego.com/inscription/trail-de-la-vallee-du-couesnon-2027/course-a-pied-running/1472022993106-19",
     "name": "Trail de la Vallée du Couesnon 2027"
   },
   {
